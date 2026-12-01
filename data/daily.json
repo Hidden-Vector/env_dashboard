@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T12:08:16.357131+09:00",
-  "generated_at_display": "2026-11-30 12:08 KST",
+  "generated_at": "2026-12-01T19:23:59.186169+09:00",
+  "generated_at_display": "2026-12-01 19:23 KST",
   "world_co2": {
     "value": null,
     "delta": "세계 배출량은 Carbon Monitor/Climate TRACE 등 외부 소스 연동 필요 (README 참고)",
@@ -12,54 +12,54 @@
     "unit": "만 톤"
   },
   "air": {
-    "pm10": 30,
-    "pm25": 18,
+    "pm10": 40,
+    "pm25": 1,
     "cai": "보통",
     "sido": "대구 동구(신암동)"
   },
   "news": [
     {
       "tag": "환경뉴스",
-      "title": "제품 설계부터 폐기까지 환경성 관리…탄소중립·순환경제 입법 추진 - 에너지데일리",
-      "source": "에너지데일리",
+      "title": "무안군, 탄소중립포인트제 우수 지자체 선정 - 핀포인트뉴스",
+      "source": "핀포인트뉴스",
+      "date": "Tue, 01 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uZ00yUUNnNnBGRTdsQkhfanYzZzhIY2QzSi05bTNhVXUtN0hKZk9ZVml5aGhPVmZwUHFfT0dMN3REd1gwd3ZuOUJUZzJtUEZpUGdJbUxXbUxHekt4S25SZFFQbl9wUW9WSGxMbzVKWDJKRkHSAXdBVV95cUxNV2dJSUZOZlF4eUZRVjFWX0pHeF93MUdaV0UwRVVvX1RPTjFCYXZ3YnlxVnBvc2ViRXRtMjRCeE5vUlIwdklVR3JQdTBMR19zZUk2azRnQ3RnUk1zZ3ZPVHIzbHZPclZtckRDMWJnaTFscG5YQXVUZw?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "JIMTOF 2026에서 확인한 탄소 중립을 위한 노력 - MFG Inc",
+      "source": "MFG Inc",
+      "date": "Tue, 01 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QT2RyQUJJRXh5dWJZMnZ1VFN4ZFF0WFBheGJPQV91andYSDV4Zm1Qb3Rnd0MxYUN0eWNMMXdiU0RuQURNMWhIUDBUMkU3SnlpckpzdWhFbHU0cWk0c3JCamp2ejFSZw?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "무안군, 탄소중립포인트제 활성화 성과…환경부 장관상 수상 - 스포츠동아",
+      "source": "스포츠동아",
+      "date": "Tue, 01 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wT01IVHdMZWRDWFB1X1hmYnYzV0ZzU25FdFNJSDZicngwV3pTNUN5V20ySG1xcTNFQ2xNUFNaSHF4Y3hONWJ5WUt6bkxqYUowLV9Zb1Q4RWpXUFdLMkt6TWJIbjRhMDZ5cV9wNjdkT2F6Zw?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "무안군, 2026년 탄소중립포인트제 우수 지자체 선정 - https://www.theleader.co.kr/",
+      "source": "https://www.theleader.co.kr/",
       "date": "Mon, 30 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yWFByZi1VOVFGaXREeDBfZVhrWE9UWWZXcHRYTXMwWUE0eFkxbkFrSEJva0FNRXVGSWtPc3l3eThyVkx5WG1LMC0tem9zNXNnSTg0RC03UERLMkJWMDByU0d3eXJxZzV2eUVoZ3N2SkxnQQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sRndQN2NIcFo0NGVYOFQ4c3diN1hZOGNTVlhTZnVWbWVCMHFUVWoxYmhQTzgwTFlJYncyMG41MnkyUGVNeW1WVXVBa0ZHVU1WLXI1LTRqYjl2THNOM2ZHZFBOdHNMVWh5Mno4QnFB?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "동두천시, 맘스런과 탄소중립 실천·주민참여 활성화 위한 업무협약 체결 - 경인매일",
+      "source": "경인매일",
+      "date": "Tue, 01 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hTjZwSjlQMWlQcVZhOHg3aUhGU2lHOV83YXV4U1RsRVRzOWI3UW9IWExjc0I4Ujg1N2JOSnhKbHhnTzlrOFdaNUZ0QjJuOVVzRVV6UUQyWlA4N0JwT01tcGd4YVJGaDUt?oc=5"
     },
     {
       "tag": "환경뉴스",
       "title": "[한국환경산업기술원] 한국환경산업기술원-제주도, 탄소중립 실현과 녹색경제 활성화 맞손 - 워터저널",
       "source": "워터저널",
-      "date": "Mon, 30 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EZkY2Q3M2ZDhUZ2ViTlRVWWJ0SFBHMFVJNEc5MkJFZHRvYWstM29nOFlnQUpxd2M3SkFUX1pSb3BXVHktQjFHcEpzUmpCeDlfSTkxdHFOYkJGb3QyRVk4RU5ITXVaaGE3ZE5OMUtIU2VyQmt2U1HSAXZBVV95cUxNRGZGNkNzNmQ4VGdlYk5UVVlidEhQRzBVSTRHOTJCRWR0b2FrLTNvZzhZZ0FKcXdjN0pBVF9aUm9wV1R5LUIxR3BKc1JqQng5X0k5MXRxTmJCRm90MkVZOEVOSE11WmhhN2ROTjFLSFNlckJrdlNR?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "용인특례시, 지역 대학과 국악·창작극 접목한 기후·환경 특별교육 - 매일일보",
-      "source": "매일일보",
       "date": "Sun, 29 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yWUZSSUFaOHRJUkg2MkhybmtScUozUjF6Q3RlX0N0b1VZTjBPU193REYyZ0dpYWxXVUFHb3N2WjZvZ3p5X3ZTVG9yNm1hWU51TGwwSXhob3I0R3Q2bFBZUHNjQVk?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "환경산업기술원-제주도, 탄소중립·녹색경제 활성화 맞손 - 전기신문",
-      "source": "전기신문",
-      "date": "Fri, 27 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJbzhCZHltX0J2ZmNucnBENmxoWXlBdlVYRE5ITXFmTlJ3eF9YbTNFWG8yY0cyNkhoZWZYMGNNbHVOR1B0QkZjdkVYTEJfUmhVZXJPMXY0UG11QzZfQTMwWjlFQV9VMFNLcjJxedIBcEFVX3lxTFBNcl9WdllPaWxPVGhPc1RGcU8ta3RNQTNWdUF6S3RybmtGc0QxaWdaS0hPYjNVbkZ5eTFvUE5CNDFZNGtqamRxYmxHbVlBRENuYWlMR2VTQzFCZnlwSzZDUVpDSDVla25NQ01TTkFEZHc?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "환경산업기술원-제주도, '탄소중립 및 녹색경제' 맞손 - 국토일보",
-      "source": "국토일보",
-      "date": "Fri, 27 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSVFhEOUhUc051ODdYMFdaSVB5X1RueDZ6T0NhYVJNR2dDbnVZNTE0Q3N5UEdjUnl4cGJwLVV1bHdsa0trZnc3UTZ2MURMSDNLc3BNbnpkYnJnZWw3VldjNl9NSQ?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "노원구, 탄소중립 선도도시 넘어 ‘녹색 전환’ 속도…2034년 35만t 감축 - 헤럴드경제",
-      "source": "헤럴드경제",
-      "date": "Sun, 29 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzZFRKOV83MV9lNGJ3WkY3ZTFyZXpnX0VpVWV0ZzBoODdlOFNWUmtjQmhxNmdrWkFDOVdJb1gyby1Pb1V5RnVGdzMzeUNlZXVZd3ZXb09R?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zVS02Y0VvdTB3WDRuQjZUaEMyQWNtbndqY0N5bjA1V3Myek1YNTZ0RV94T0xOd3RIWUdRMnBsVVliQkZVSzluM2ExelJYYm9jZW1ybzgwazluY0d2MmxEOVdpTkJUdmxlNGFVNWFzRVlzd9IBdkFVX3lxTE1EZkY2Q3M2ZDhUZ2ViTlRVWWJ0SFBHMFVJNEc5MkJFZHRvYWstM29nOFlnQUpxd2M3SkFUX1pSb3BXVHktQjFHcEpzUmpCeDlfSTkxdHFOYkJGb3QyRVk4RU5ITXVaaGE3ZE5OMUtIU2VyQmt2U1E?oc=5"
     }
   ],
-  "fact": "전 세계 플라스틱의 약 9%만이 실제로 재활용되고 있습니다."
+  "fact": "태양광 발전 비용은 지난 10여 년간 큰 폭으로 하락해 여러 지역에서 가장 저렴한 전력원 중 하나가 되었습니다."
 }
