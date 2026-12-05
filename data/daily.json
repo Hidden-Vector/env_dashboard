@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T19:55:17.408485+09:00",
-  "generated_at_display": "2026-12-04 19:55 KST",
+  "generated_at": "2026-12-05T12:20:18.218094+09:00",
+  "generated_at_display": "2026-12-05 12:20 KST",
   "world_co2": {
     "value": null,
     "delta": "세계 배출량은 Carbon Monitor/Climate TRACE 등 외부 소스 연동 필요 (README 참고)",
@@ -12,8 +12,8 @@
     "unit": "만 톤"
   },
   "air": {
-    "pm10": 39,
-    "pm25": 21,
+    "pm10": 48,
+    "pm25": 33,
     "cai": "보통",
     "sido": "대구 동구(신암동)"
   },
@@ -27,17 +27,10 @@
     },
     {
       "tag": "환경뉴스",
-      "title": "롯데칠성음료, 글로벌 환경평가서 기후변화 A등급…탄소중립 행보 주목 - 미래경제",
-      "source": "미래경제",
+      "title": "삼호유치원, 생활 속 실천으로 탄소중립 앞장 - 영암열린신문",
+      "source": "영암열린신문",
       "date": "Fri, 04 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZRGRVVVNtbGR4NlRBMXdwei1iSFhtTFRpdGp1RTZCM1JEZHJwWlNhY1NfUzdBSDI4ZE5USDRrOE9qOW1ZVXBoRGFueVJOUE0zM2pFNTVmdnZnY1BmUVo3bGgzV2t4Q2JCN0dIaw?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "김해시, 탄소중립도시 비전 선포…2030년 온실가스 39.8% 감축 - CNB뉴스",
-      "source": "CNB뉴스",
-      "date": "Fri, 04 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xM0o2cU45TllmS0hvdUxVNkljOER3dVNiamdIbF9RSEdYa2hKaDhhMW5qczRkUUs5dlJTSWVScWtLT3lmc0ZMVUs3b0JNRmdBV2UwMjdJUklrNWgweEtXNVk3a2FoVlItRVZJ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBFZ0RjbWl5Nnc1UHVZeGowOHhHWFB6dUxlZUV1WnlVY0NJNy1IMGk5YjJHNWxWS25KSGFjQzhtdFEzbFJlbkpsSjIxU28?oc=5"
     },
     {
       "tag": "환경뉴스",
@@ -48,18 +41,25 @@
     },
     {
       "tag": "환경뉴스",
-      "title": "울산시 기후위기 대응 탄소중립 역량강화 연수회(워크숍) 개최 - 영남연합뉴스",
-      "source": "영남연합뉴스",
+      "title": "탄소중립·기후위기 적응, 국제 연구 협력 강화 - 환경일보",
+      "source": "환경일보",
       "date": "Fri, 04 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xZUQ5X01VXzRqV3FsUG9lb3VYU3hrdEdrajRod0dfM2h0NGt5UjJZdURyZERFbjk5V2R5VTM5blRralVEdEFFd3oweVlZSWVQNDFkcEpTNnYwX1pBRC1wSFpDZ3U0WnlVbHNSaUhHMA?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pU2Nlbm0xeW9hRzB3bDFadU52SEE1R2htU2FxUkUzLU5VZDcwU2NUV19tMXl6eXFNMENVZHJ6QlN6alpGRDZTNFBJRXFRdWJ3OTVmc0l4WFBIUFQxRXd3RVBxTDJpSnJ5?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "김해시, 2030년까지 온실가스 39.8% 감축…탄소중립생태도시 비전 선포 - 김해일보",
-      "source": "김해일보",
+      "title": "김해시, 탄소중립도시 비전 선포…2030년 온실가스 39.8% 감축 - CNB뉴스",
+      "source": "CNB뉴스",
       "date": "Fri, 04 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NSUt0NjVmNVNDYmtnbXhOR2NuVHV0LTBmZUd2NnZ5S1l6QzdWS21SU1JWNjlJUUVKTTVlZkpmMURoQVg3Zm1KVWFhaVB5OHdpakZXMkpUUVF5bV9SMzRzN09oMVA5V2pxMHRySA?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xM0o2cU45TllmS0hvdUxVNkljOER3dVNiamdIbF9RSEdYa2hKaDhhMW5qczRkUUs5dlJTSWVScWtLT3lmc0ZMVUs3b0JNRmdBV2UwMjdJUklrNWgweEtXNVk3a2FoVlItRVZJ?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "[한국환경산업기술원] 한국환경산업기술원-제주도, 탄소중립 실현과 녹색경제 활성화 맞손 - 워터저널",
+      "source": "워터저널",
+      "date": "Sun, 29 Nov 2026",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zVS02Y0VvdTB3WDRuQjZUaEMyQWNtbndqY0N5bjA1V3Myek1YNTZ0RV94T0xOd3RIWUdRMnBsVVliQkZVSzluM2ExelJYYm9jZW1ybzgwazluY0d2MmxEOVdpTkJUdmxlNGFVNWFzRVlzd9IBdkFVX3lxTE1EZkY2Q3M2ZDhUZ2ViTlRVWWJ0SFBHMFVJNEc5MkJFZHRvYWstM29nOFlnQUpxd2M3SkFUX1pSb3BXVHktQjFHcEpzUmpCeDlfSTkxdHFOYkJGb3QyRVk4RU5ITXVaaGE3ZE5OMUtIU2VyQmt2U1E?oc=5"
     }
   ],
-  "fact": "국제사회는 파리협정을 통해 산업화 이전 대비 지구 평균기온 상승을 1.5도 이내로 억제하는 것을 목표로 하고 있습니다."
+  "fact": "한국은 2050년 탄소중립을 국가 목표로 선언했습니다."
 }
