@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T12:20:18.218094+09:00",
-  "generated_at_display": "2026-12-05 12:20 KST",
+  "generated_at": "2026-12-06T11:58:01.372330+09:00",
+  "generated_at_display": "2026-12-06 11:58 KST",
   "world_co2": {
     "value": null,
     "delta": "세계 배출량은 Carbon Monitor/Climate TRACE 등 외부 소스 연동 필요 (README 참고)",
@@ -12,8 +12,8 @@
     "unit": "만 톤"
   },
   "air": {
-    "pm10": 48,
-    "pm25": 33,
+    "pm10": 9,
+    "pm25": 6,
     "cai": "보통",
     "sido": "대구 동구(신암동)"
   },
@@ -27,13 +27,6 @@
     },
     {
       "tag": "환경뉴스",
-      "title": "삼호유치원, 생활 속 실천으로 탄소중립 앞장 - 영암열린신문",
-      "source": "영암열린신문",
-      "date": "Fri, 04 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBFZ0RjbWl5Nnc1UHVZeGowOHhHWFB6dUxlZUV1WnlVY0NJNy1IMGk5YjJHNWxWS25KSGFjQzhtdFEzbFJlbkpsSjIxU28?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
       "title": "[SDG 13] 빛보는 탄소중립, 명예도 얻고, 돈도 된다 - SDG뉴스",
       "source": "SDG뉴스",
       "date": "Thu, 03 Dec 2026",
@@ -41,25 +34,32 @@
     },
     {
       "tag": "환경뉴스",
-      "title": "탄소중립·기후위기 적응, 국제 연구 협력 강화 - 환경일보",
-      "source": "환경일보",
-      "date": "Fri, 04 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pU2Nlbm0xeW9hRzB3bDFadU52SEE1R2htU2FxUkUzLU5VZDcwU2NUV19tMXl6eXFNMENVZHJ6QlN6alpGRDZTNFBJRXFRdWJ3OTVmc0l4WFBIUFQxRXd3RVBxTDJpSnJ5?oc=5"
+      "title": "김해시, 탄소중립생태도시 비전 선포…2030년 온실가스 39.8% 감축 - 뉴스프리존",
+      "source": "뉴스프리존",
+      "date": "Sat, 05 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDYVNHYnhuTnRXeGh5bi1sLVBtMzZpQ1M2U2NDWENJM1ZvTHVtcjBhQU1ZWEdMU1NKWGdtcGJzZ3NxMXVUcERoZF90S1NVVDBwV0VUSENlbTFHdTYtT2xoY3lkM0VvY0o4MXNjdFI1VnBkeXPSAXdBVV95cUxQTFFVVWwxUy1od0JTeVNxZFlYQVh3Mm9nOWhEUVBTbzY3VkhHTWdRaTFGV3RZTlM2Szh5aHFiZ3ZpNWtiX0V2VVBoZWtQaU5ZMnVIWW40REVPT3dxWEV0cl9DMmhjT0FZTHpfQXRWOFhHVmhidDFUdw?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "김해시, 탄소중립도시 비전 선포…2030년 온실가스 39.8% 감축 - CNB뉴스",
-      "source": "CNB뉴스",
+      "title": "삼호유치원, 생활 속 실천으로 탄소중립 앞장 - 영암열린신문",
+      "source": "영암열린신문",
       "date": "Fri, 04 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xM0o2cU45TllmS0hvdUxVNkljOER3dVNiamdIbF9RSEdYa2hKaDhhMW5qczRkUUs5dlJTSWVScWtLT3lmc0ZMVUs3b0JNRmdBV2UwMjdJUklrNWgweEtXNVk3a2FoVlItRVZJ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBFZ0RjbWl5Nnc1UHVZeGowOHhHWFB6dUxlZUV1WnlVY0NJNy1IMGk5YjJHNWxWS25KSGFjQzhtdFEzbFJlbkpsSjIxU28?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "[한국환경산업기술원] 한국환경산업기술원-제주도, 탄소중립 실현과 녹색경제 활성화 맞손 - 워터저널",
-      "source": "워터저널",
-      "date": "Sun, 29 Nov 2026",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zVS02Y0VvdTB3WDRuQjZUaEMyQWNtbndqY0N5bjA1V3Myek1YNTZ0RV94T0xOd3RIWUdRMnBsVVliQkZVSzluM2ExelJYYm9jZW1ybzgwazluY0d2MmxEOVdpTkJUdmxlNGFVNWFzRVlzd9IBdkFVX3lxTE1EZkY2Q3M2ZDhUZ2ViTlRVWWJ0SFBHMFVJNEc5MkJFZHRvYWstM29nOFlnQUpxd2M3SkFUX1pSb3BXVHktQjFHcEpzUmpCeDlfSTkxdHFOYkJGb3QyRVk4RU5ITXVaaGE3ZE5OMUtIU2VyQmt2U1E?oc=5"
+      "title": "롯데칠성음료, 글로벌 환경평가서 기후변화 A등급…탄소중립 행보 주목 - 미래경제",
+      "source": "미래경제",
+      "date": "Fri, 04 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZRGRVVVNtbGR4NlRBMXdwei1iSFhtTFRpdGp1RTZCM1JEZHJwWlNhY1NfUzdBSDI4ZE5USDRrOE9qOW1ZVXBoRGFueVJOUE0zM2pFNTVmdnZnY1BmUVo3bGgzV2t4Q2JCN0dIaw?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "경기도의회 장윤정 의원, 협력국·지역교육국에 학생 환경·탄소중립교육 공동 추진 제안 - 누리일보",
+      "source": "누리일보",
+      "date": "Thu, 03 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHcnVkOE5fc1AyY3U1R1Q1NzJ0U0V4NVNRYm1laW9FaThKbEpkUG1GME93ZUJKTVNxeHdNNUUzc1E5Z0RQY21VRnViUVJYVE5TblBxY2lsbllpVXVLYVpj?oc=5"
     }
   ],
-  "fact": "한국은 2050년 탄소중립을 국가 목표로 선언했습니다."
+  "fact": "이산화탄소는 대기 중에 배출된 뒤 수백 년간 머무를 수 있어, 오늘 줄인 배출량의 효과는 수십 년 뒤에야 기후에 반영되기 시작합니다."
 }
