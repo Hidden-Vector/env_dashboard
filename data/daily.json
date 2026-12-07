@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T11:58:01.372330+09:00",
-  "generated_at_display": "2026-12-06 11:58 KST",
+  "generated_at": "2026-12-07T11:59:41.848142+09:00",
+  "generated_at_display": "2026-12-07 11:59 KST",
   "world_co2": {
     "value": null,
     "delta": "세계 배출량은 Carbon Monitor/Climate TRACE 등 외부 소스 연동 필요 (README 참고)",
@@ -12,12 +12,19 @@
     "unit": "만 톤"
   },
   "air": {
-    "pm10": 9,
-    "pm25": 6,
-    "cai": "보통",
+    "pm10": null,
+    "pm25": null,
+    "cai": "정상 수신",
     "sido": "대구 동구(신암동)"
   },
   "news": [
+    {
+      "tag": "환경뉴스",
+      "title": "보령시, 탄소중립·생태계 보전 담은 환경계획 논의 - 국제뉴스",
+      "source": "국제뉴스",
+      "date": "Mon, 07 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1d2tnVFhIYkdjMVlEbHZRbVp0T0kwMk1lUXdncXlPVjdzR3lCMFEtOERLMlJzbmkwZ2hHbC1YX256Rkl4MkRrQWl4dDRBY2NJd2E2UHJXdVhNRUxaRE9oakNGNGpORVNiQ1AtYTln?oc=5"
+    },
     {
       "tag": "환경뉴스",
       "title": "한국환경보전원, 놀이로 배우는 탄소중립…미래세대 환경교육 기반 강화 - 에너지데일리",
@@ -34,10 +41,10 @@
     },
     {
       "tag": "환경뉴스",
-      "title": "김해시, 탄소중립생태도시 비전 선포…2030년 온실가스 39.8% 감축 - 뉴스프리존",
-      "source": "뉴스프리존",
-      "date": "Sat, 05 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDYVNHYnhuTnRXeGh5bi1sLVBtMzZpQ1M2U2NDWENJM1ZvTHVtcjBhQU1ZWEdMU1NKWGdtcGJzZ3NxMXVUcERoZF90S1NVVDBwV0VUSENlbTFHdTYtT2xoY3lkM0VvY0o4MXNjdFI1VnBkeXPSAXdBVV95cUxQTFFVVWwxUy1od0JTeVNxZFlYQVh3Mm9nOWhEUVBTbzY3VkhHTWdRaTFGV3RZTlM2Szh5aHFiZ3ZpNWtiX0V2VVBoZWtQaU5ZMnVIWW40REVPT3dxWEV0cl9DMmhjT0FZTHpfQXRWOFhHVmhidDFUdw?oc=5"
+      "title": "김해시, 미세먼지 없는 탄소중립생태도시 비전 선포 - 서울뉴스통신",
+      "source": "서울뉴스통신",
+      "date": "Mon, 07 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DYjFQNlJUWTF6TjZpT2tidExGMW1NMG9Vbkx0QmI4UlJ2ZlVKMWtoUUNaVEdDLTVGa2dCR25pQURNUExpRDlKRlJqZGVGRUJDbUc1N2oxYnE2SFNjcXNqeDg3RGw1MkhaQjVv?oc=5"
     },
     {
       "tag": "환경뉴스",
@@ -52,14 +59,7 @@
       "source": "미래경제",
       "date": "Fri, 04 Dec 2026",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZRGRVVVNtbGR4NlRBMXdwei1iSFhtTFRpdGp1RTZCM1JEZHJwWlNhY1NfUzdBSDI4ZE5USDRrOE9qOW1ZVXBoRGFueVJOUE0zM2pFNTVmdnZnY1BmUVo3bGgzV2t4Q2JCN0dIaw?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "경기도의회 장윤정 의원, 협력국·지역교육국에 학생 환경·탄소중립교육 공동 추진 제안 - 누리일보",
-      "source": "누리일보",
-      "date": "Thu, 03 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHcnVkOE5fc1AyY3U1R1Q1NzJ0U0V4NVNRYm1laW9FaThKbEpkUG1GME93ZUJKTVNxeHdNNUUzc1E5Z0RQY21VRnViUVJYVE5TblBxY2lsbllpVXVLYVpj?oc=5"
     }
   ],
-  "fact": "이산화탄소는 대기 중에 배출된 뒤 수백 년간 머무를 수 있어, 오늘 줄인 배출량의 효과는 수십 년 뒤에야 기후에 반영되기 시작합니다."
+  "fact": "전 세계 온실가스 배출량의 약 4분의 1은 식량 생산 과정에서 발생합니다."
 }
