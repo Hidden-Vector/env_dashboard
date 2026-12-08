@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T11:59:41.848142+09:00",
-  "generated_at_display": "2026-12-07 11:59 KST",
+  "generated_at": "2026-12-08T16:25:18.425001+09:00",
+  "generated_at_display": "2026-12-08 16:25 KST",
   "world_co2": {
     "value": null,
     "delta": "세계 배출량은 Carbon Monitor/Climate TRACE 등 외부 소스 연동 필요 (README 참고)",
@@ -12,54 +12,54 @@
     "unit": "만 톤"
   },
   "air": {
-    "pm10": null,
-    "pm25": null,
-    "cai": "정상 수신",
+    "pm10": 6,
+    "pm25": 6,
+    "cai": "좋음",
     "sido": "대구 동구(신암동)"
   },
   "news": [
     {
       "tag": "환경뉴스",
-      "title": "보령시, 탄소중립·생태계 보전 담은 환경계획 논의 - 국제뉴스",
-      "source": "국제뉴스",
-      "date": "Mon, 07 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1d2tnVFhIYkdjMVlEbHZRbVp0T0kwMk1lUXdncXlPVjdzR3lCMFEtOERLMlJzbmkwZ2hHbC1YX256Rkl4MkRrQWl4dDRBY2NJd2E2UHJXdVhNRUxaRE9oakNGNGpORVNiQ1AtYTln?oc=5"
+      "title": "경남정보대, 학생 아이디어로 캠퍼스 탄소중립 해법 찾는다 - 글로벌이코노믹",
+      "source": "글로벌이코노믹",
+      "date": "Tue, 08 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZTlxUmdmeFBZMWFuTHFxOGpySjNKMWQtY3Fxc3BSZ1ZWWl9WdkNlbThPY3pkeU5rLTloUUJmRGUxRTA5SDYtalU0bmU2R0JQMnAzcXRSazItRnJFUTJQMzktNGUtOTlLeTdZT0s2ejRNX0N2R2hpMGxCaWhqZVVXRGdaT3E?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "한국환경보전원, 놀이로 배우는 탄소중립…미래세대 환경교육 기반 강화 - 에너지데일리",
+      "title": "삼양사, CDP 기후변화 평가 3년 연속 ‘A등급’…탄소중립 속도 - 비즈트리뷴",
+      "source": "비즈트리뷴",
+      "date": "Tue, 08 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qSnFmX1gzc29GX21YNlJGejVtQ3B1bElDaEZMSWhYOWhuT3FhanV5MkJ3NFJpY3ZzRXM1LXF2dVhNZmxsMHZxU2FZRFhUWk54aXVDMWNnbGpwOE1BRGFxU2dvZURTQjgxQVZ5TV9oS3E?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "한국환경공단·한화비전, 폐가전 자원순환으로 탄소중립 실천…ESG 경영 확산 - 에너지데일리",
       "source": "에너지데일리",
-      "date": "Fri, 04 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TRDQ2Sy00ZFN3RVBvZUtfb1VaQUZ1M2ZOdlkteXhqWjVEXzBqN1hpYWhob0V3U2NueDEtOWRlUTNSdXNMQ1l6X1lRM0ZYc1pKSXFJRnJQUnlIQTBXdDZWWnhxcjFGUTJsZkJUZFRrTF94QQ?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "[SDG 13] 빛보는 탄소중립, 명예도 얻고, 돈도 된다 - SDG뉴스",
-      "source": "SDG뉴스",
-      "date": "Thu, 03 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xVEpJYkNoN0ptU2lnUllxSUI0UUpsZWp0WmhNWU55cGVPRVBYLXY3M2ZOdUU4V1NXck1YVVQ2X0RkVEtTVUFoSXNYNHFYR0xvWUJqdEdDbTF0M04tamE3Q1hmeE9mT1XSAWtBVV95cUxOcnpYVWhEeUVEbk9QOG1Ob3RQN0VwZjFrVnVoYnR2YTFJWnhCTDNZQ09NcW1xWXc5WDdMd2toRGp4ZzF4UUViS2tsTHhtTm9iUmNpR0xiMzk4VTBzMlJPTzZMSFZ3MjVaSU9mQQ?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "김해시, 미세먼지 없는 탄소중립생태도시 비전 선포 - 서울뉴스통신",
-      "source": "서울뉴스통신",
       "date": "Mon, 07 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DYjFQNlJUWTF6TjZpT2tidExGMW1NMG9Vbkx0QmI4UlJ2ZlVKMWtoUUNaVEdDLTVGa2dCR25pQURNUExpRDlKRlJqZGVGRUJDbUc1N2oxYnE2SFNjcXNqeDg3RGw1MkhaQjVv?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yUnNvVi1NSlVUUzg1Y2N1VW9DNkRWZkZ6OXdRbFdmam1EbUF3ZzVLOVdsRjNmVHZBc3RHTXZSdHlqZVJxNkhxbEFhQ3FMWTBEbUduOVdZUlprbmlhTUFoZkJSeGRwWktXUnBNOVQ3cndDUQ?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "삼호유치원, 생활 속 실천으로 탄소중립 앞장 - 영암열린신문",
-      "source": "영암열린신문",
-      "date": "Fri, 04 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBFZ0RjbWl5Nnc1UHVZeGowOHhHWFB6dUxlZUV1WnlVY0NJNy1IMGk5YjJHNWxWS25KSGFjQzhtdFEzbFJlbkpsSjIxU28?oc=5"
+      "title": "삼양사, '3년 연속 CDP 기후변화 평가 A등급'…글로벌 탄소중립 선도 입증 - 비즈월드",
+      "source": "비즈월드",
+      "date": "Tue, 08 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DcjVxVlV2aThYQzlEZ3FBS0Jvb2VGN2ZQdFprVm1tQU9QemQ5eExOMVoxQmJ6OHhjV2VjMmtIZDR1aE5uNFhmT3p5Qm8tVVgxQXFfd29DMEhvRGJXY1RjYm8zWklVU2ZWeWc?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "롯데칠성음료, 글로벌 환경평가서 기후변화 A등급…탄소중립 행보 주목 - 미래경제",
-      "source": "미래경제",
-      "date": "Fri, 04 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZRGRVVVNtbGR4NlRBMXdwei1iSFhtTFRpdGp1RTZCM1JEZHJwWlNhY1NfUzdBSDI4ZE5USDRrOE9qOW1ZVXBoRGFueVJOUE0zM2pFNTVmdnZnY1BmUVo3bGgzV2t4Q2JCN0dIaw?oc=5"
+      "title": "삼양사, 3년 연속 CDP 'A' 등급…탄소중립 이행 속도 - 뉴스핌",
+      "source": "뉴스핌",
+      "date": "Mon, 07 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RTFBvQVhMU0lWdlFPbVNtdFphbXFIYkhZdVFzQzczSTdhTTFSb1ZaWEdCVjBBTm9BazctdnB1WlBmYjQ1Zm81dF9CSXFvTVJWb2JDN2t3bm9SOHJG?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "경기도의회 도시환경위원회, 탄소중립·재생에너지 현장 점검…“도민 체감형 친환경 에너지 정책 모색” - 경기시사투데이",
+      "source": "경기시사투데이",
+      "date": "Mon, 07 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54YkRpTkZGcjl2WlhYOU9QcDBkZVJwWlAxYklvMDhvOTk0TU42Vm1Zd0lMT2NQWnZEYnFJQ2tYVklxdnZjT1BPN2Y4TUQxd3A5SDhDX1FzN3RpbVU4R0s1ZjkxSl8xMDRV?oc=5"
     }
   ],
-  "fact": "전 세계 온실가스 배출량의 약 4분의 1은 식량 생산 과정에서 발생합니다."
+  "fact": "산업화 이전 대비 대기 중 이산화탄소 농도는 약 50% 증가했습니다."
 }
