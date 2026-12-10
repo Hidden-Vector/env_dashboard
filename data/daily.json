@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T15:26:52.851175+09:00",
-  "generated_at_display": "2026-12-09 15:26 KST",
+  "generated_at": "2026-12-10T19:09:15.828703+09:00",
+  "generated_at_display": "2026-12-10 19:09 KST",
   "world_co2": {
     "value": null,
     "delta": "세계 배출량은 Carbon Monitor/Climate TRACE 등 외부 소스 연동 필요 (README 참고)",
@@ -12,12 +12,26 @@
     "unit": "만 톤"
   },
   "air": {
-    "pm10": 5,
-    "pm25": 5,
-    "cai": "보통",
+    "pm10": 8,
+    "pm25": 8,
+    "cai": "좋음",
     "sido": "대구 동구(신암동)"
   },
   "news": [
+    {
+      "tag": "환경뉴스",
+      "title": "플로깅·업사이클링으로 생활 속 탄소중립..송악사회복지관 환경 프로그램 마무리 - 당진신문",
+      "source": "당진신문",
+      "date": "Thu, 10 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Qa3gyRTVQOEdKMUVPQXUzdFJNWVhpd3JIT2JOakJ3UXpuV0prcm8tQ2hEdUZTeVZSYkoyTmZyYnl1OHdkVDVqZ1JQaF9ycVhaTXU4ckh4emFlMzZXLUd2UElwUnJmRUVH?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "올해도 탄소중립 실천…내 포인트는 얼마 - 광주드림",
+      "source": "광주드림",
+      "date": "Wed, 09 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sYlJvbDgzZ3VIVEdQXzZIaGNhSzBMZ01xQ3JPb2tOdTBaek9YcVNMT2FUQlB1TW91SUh0UDZOa21yUHBNTDVRSmhrU2V1RDlGZGJSZEUxRko4REk3Y20tSmRGVEpISFBhdEE?oc=5"
+    },
     {
       "tag": "환경뉴스",
       "title": "경기도의회 도시환경위원회, 탄소중립·재생에너지 현장 점검…“도민 체감형 친환경 에너지 정책 모색” - 경기도뉴스포털",
@@ -27,39 +41,25 @@
     },
     {
       "tag": "환경뉴스",
-      "title": "‘2050 탄소중립’ 추진하는 락앤락…\"CDP 평가 2년째 A등급\" - 서울경제TV",
-      "source": "서울경제TV",
-      "date": "Wed, 09 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JSjkzVXRCMEIySFo4Sm1LSnVOOTl5RE9PbjVTOUVKZUNlRUVYLWpUX2J6T3dMQlpOQXpDWGRyMUdTR0x2YUJaZmRZZHFubnFfQzNVUUwzanplNkV4MXNFcV8zUXc?oc=5"
+      "title": "경북도, 기후·환경 신산업 국비 2517억원 확보…탄소중립 산업화 속도 - 신아일보",
+      "source": "신아일보",
+      "date": "Thu, 10 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrNzVZQlhOT0hYbjRHVTIzRlY2NlVWUzd6SEQ3Y1d4ZHBxdi1MckVKM2N2QnVWYkhqREhhTkx5YmN3VFZocUVpNHNVRE5CZFpvZDBwOTRWeENsYlpmSmVUVVl1SUZQbzNQWTdRTW5CLW0?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "한전KDN, 나주 취약계층 LED 조명 교체… 에너지 복지·탄소중립 동시 실현 - 에너지데일리",
-      "source": "에너지데일리",
+      "title": "탄소중립 항만, 국가 에너지 대전환 이끈다 - 환경일보",
+      "source": "환경일보",
       "date": "Wed, 09 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FdUNjUUlpRmNGOWppTVZPQlNtcExSTTdGbkw5VUUzbVZ3b19qR3dmY3k2b2NQdWR0MUkzdmUyTUh1aHRReW1UWGZycE0zY1RjNEZsd0RqNXZKRGZ0WnRIa0x6Ynp6VVlBUDF4cnF0V2U1QQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fUU5QUjhxaFdCakpRbjFRTUUzLWlsVUxWUnotRkZsMTY3aU1remJ2UXFEY04xMHAydkh5QXYzRkVMRVdJd0c5ODRQY2JmLWVfLWNqVWxrQnJkLTJkZG5zSFhGaWoxZHJM?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "부안군, 192억원 규모 탄소중립체험관 추진…국비 확보 - www.thepowernews.co.kr",
-      "source": "www.thepowernews.co.kr",
-      "date": "Wed, 09 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PeWd2dVp6V3ZpQ0ZkN2FiRWU4U0tqcUtmanN4T1dCb21LYUxWaTlHWjlwd0VWdWRDS2FKVm5FSC1UOXB0dC1ZUTR6X1RGTFdIczhPOHp3R05vRXFsS0szSFk3Q054RDRqYW9UckZ4emQtdWlHUldiUGYwcU8tUQ?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "한국동서발전, 탄소중립·지역상생 성과 ′한국ESG대상′ 수상 - 울산종합일보",
-      "source": "울산종합일보",
-      "date": "Wed, 09 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13U1NuYU8tYjBNVWZBOWZvRVZGeWJFYWN2NDRuM2tLUW9zQWxRSnFYWE5zVXRXc2RUNy1lSW1ubG51amcxblc0Nlo5OEoxZXdjWEVpWFRYcHFFb2k1aXNWQ3ByMERjVTNQa3pBTlhR?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "기후변화 대응 3년 연속 ‘A등급’···삼양사, 탄소중립 ‘박차’ - 이뉴스투데이",
-      "source": "이뉴스투데이",
-      "date": "Wed, 09 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oWXpfQkVMVVg4b0l1dU9lRUNySndhengxQUI0YlY3MF90T3JwWkpoUGdHM2w3VDhlZlpSRmQ1V1Nvd1k5S3A5TFZEa0RDM3FaVjdsUi02TGFqTWx5Sjl0ZkE3X2FaeDFYOXNjWDJCUlDSAXRBVV95cUxOSklSU3h4Mm40bDZXWU9NUHpWSV9yQ1pad1I3WXFDZDhSQW5xTlpmbmxxLU80b0tOWHpTZUl6SUJUVFVBcUdLbC1sYzRkOWp0YVNYSjV5blZua3daQXJqNmJmMUVWNThPR3BGN1VDTzlLZk5teg?oc=5"
+      "title": "광주환경공단, '탄소중립·취약계층 지원 결실'... 지역사회공헌 인정제 2년 연속 A+ - 뉴스워커",
+      "source": "뉴스워커",
+      "date": "Thu, 10 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10N2xINThjd0V2bWQ2ZmM5WHZFcFVzdU5GNFhKcFF6SUQ2VDZEOXlRVDByTWhEMHVzeXpIRTNqM2hxWFJJREwwT1kxMmk0MGFwUlM2NlJBMmVWR25WbUhJOHhrZk45Q1NaREliMm1xel_SAXRBVV95cUxQVEIyRlhmMFFRci1lU0xZcDRLN1d0UzRQRUZ2SExWODZLWW0yX0ZQemdPRlRDUGtfOVpKUG5CbDh2TXpSYWxNLUhMSXQzUW5DNFVTLVZrb1BXWndVS2NiQTlfUjBxbkxzekZXZEg4d3NuVEZoNg?oc=5"
     }
   ],
-  "fact": "나무 한 그루는 평균적으로 1년에 약 20~25kg의 이산화탄소를 흡수합니다."
+  "fact": "전 세계 플라스틱의 약 9%만이 실제로 재활용되고 있습니다."
 }
