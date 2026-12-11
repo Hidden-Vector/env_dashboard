@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T19:09:15.828703+09:00",
-  "generated_at_display": "2026-12-10 19:09 KST",
+  "generated_at": "2026-12-11T20:23:19.954099+09:00",
+  "generated_at_display": "2026-12-11 20:23 KST",
   "world_co2": {
     "value": null,
     "delta": "세계 배출량은 Carbon Monitor/Climate TRACE 등 외부 소스 연동 필요 (README 참고)",
@@ -12,54 +12,54 @@
     "unit": "만 톤"
   },
   "air": {
-    "pm10": 8,
-    "pm25": 8,
+    "pm10": 14,
+    "pm25": 10,
     "cai": "좋음",
     "sido": "대구 동구(신암동)"
   },
   "news": [
     {
       "tag": "환경뉴스",
-      "title": "플로깅·업사이클링으로 생활 속 탄소중립..송악사회복지관 환경 프로그램 마무리 - 당진신문",
-      "source": "당진신문",
-      "date": "Thu, 10 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Qa3gyRTVQOEdKMUVPQXUzdFJNWVhpd3JIT2JOakJ3UXpuV0prcm8tQ2hEdUZTeVZSYkoyTmZyYnl1OHdkVDVqZ1JQaF9ycVhaTXU4ckh4emFlMzZXLUd2UElwUnJmRUVH?oc=5"
+      "title": "[탄소중립과 혁신V] (16)'카본 디자인' 시대를 여는 환경공학 - 테크M",
+      "source": "테크M",
+      "date": "Fri, 11 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wVHhBMEk3Wk93TF9VbEE3LTM2MnUxc1Zyb1lqMFRyalFTM2J2VEl0UkxfZFFhUjFUVjFoUGU5V2RGNVRnUmxlY0xqSVRsS3VfeFI5bzl6bEJ3RFZvMXo0bnpCUXN1UdIBakFVX3lxTE8xQ29wajhuNmZpQ1NRWkViZDdlRE8xTEs1RjRRc2s5SEpfaHFVSVRIMDFNaERla1FsR0ZVYkVZLTREV2VlVXBWbVlPc2d5RG9MaG1kaGstV2wzYm1rdkhmNkRfNkZyWmo1UEE?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "올해도 탄소중립 실천…내 포인트는 얼마 - 광주드림",
-      "source": "광주드림",
-      "date": "Wed, 09 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sYlJvbDgzZ3VIVEdQXzZIaGNhSzBMZ01xQ3JPb2tOdTBaek9YcVNMT2FUQlB1TW91SUh0UDZOa21yUHBNTDVRSmhrU2V1RDlGZGJSZEUxRko4REk3Y20tSmRGVEpISFBhdEE?oc=5"
+      "title": "계룡시, 시민 참여형 환경교육으로 탄소중립 실천 확산 - 글로벌뉴스통신GNA",
+      "source": "글로벌뉴스통신GNA",
+      "date": "Fri, 11 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UMUlSTEx5R05SbHc0WktYbUp0aUxZUFdpdWFyZVJWdzh5YWxidXpCcHF1bHVmMUNKM1BNc09pUEpWb0V3WFF6OXF0bklNVGhGNi1QZ1lxWVhITXZYWDBmUG8wcnNCRUstdF9OOWpEQlV5amot?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "경기도의회 도시환경위원회, 탄소중립·재생에너지 현장 점검…“도민 체감형 친환경 에너지 정책 모색” - 경기도뉴스포털",
-      "source": "경기도뉴스포털",
-      "date": "Tue, 08 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdVROcVRKR3BKR0xZVElqUnU5VjU1aWJLV0RtX1VCR1ZoeDdpM1ZWdmhuOTJtZjVyUFF1RU5xU0FwNnpKREJRZHF5dTdzaHMxUVNTZUVyR0dDblI3SzZYSVQ2OU5ESkpHcEFRU29aNXJGOENJeGY0RGEwbEstNDRtLURWaktDVUlSNTZSag?oc=5"
+      "title": "계룡시, 시민 참여형 환경교육으로 탄소중립 실천 확산 - 대전시티저널",
+      "source": "대전시티저널",
+      "date": "Fri, 11 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tWUlvUDRrdl9PZXQtNkpZS1JOUjRNbHhyVHQ4cU5VT01acnlNb2hVdFp1ZDJyaFpLbHBWVzlxTF9pYlNLVTdnOHIyMFk1R1JCWkE2VmhxQjNtekZmOFhzeWFQV3ZvQQ?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "경북도, 기후·환경 신산업 국비 2517억원 확보…탄소중립 산업화 속도 - 신아일보",
-      "source": "신아일보",
-      "date": "Thu, 10 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrNzVZQlhOT0hYbjRHVTIzRlY2NlVWUzd6SEQ3Y1d4ZHBxdi1MckVKM2N2QnVWYkhqREhhTkx5YmN3VFZocUVpNHNVRE5CZFpvZDBwOTRWeENsYlpmSmVUVVl1SUZQbzNQWTdRTW5CLW0?oc=5"
+      "title": "화성시환경재단, 시민 참여형 환경사업 성과 공유…탄소중립 실천 기반 강화 - 아시아투데이",
+      "source": "아시아투데이",
+      "date": "Fri, 11 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84UG5qOHlEYU5PWmJvUDBkQWRZejYxb0tib1pMRHJiOXEwWWFkQ0tfX2Y3dndVdWw0c1hmSmJQVmIxRkF1LXl2MFltNGoyWk9KR0xhUWtjdy1zNFF2TEl6b013Wkd2Y2w1Q1VNR0Rn?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "탄소중립 항만, 국가 에너지 대전환 이끈다 - 환경일보",
-      "source": "환경일보",
-      "date": "Wed, 09 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fUU5QUjhxaFdCakpRbjFRTUUzLWlsVUxWUnotRkZsMTY3aU1remJ2UXFEY04xMHAydkh5QXYzRkVMRVdJd0c5ODRQY2JmLWVfLWNqVWxrQnJkLTJkZG5zSFhGaWoxZHJM?oc=5"
+      "title": "계룡시, 시민 참여형 환경교육 확대… 탄소중립 실천 기반 강화 - 뉴스인뉴스",
+      "source": "뉴스인뉴스",
+      "date": "Fri, 11 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kX1pvdmJ3V0ZNSVVla0xNQlR2LUV4d3RZNGo0NExwd19vV2lhNXJLcWZXMTEyd2V4XzVndUFyeHFEZmVnWG1mclo0REIyMEV1V2NSMWFONkdDYVVpXy1ldWJVX2dQU0h1RmpkRQ?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "광주환경공단, '탄소중립·취약계층 지원 결실'... 지역사회공헌 인정제 2년 연속 A+ - 뉴스워커",
-      "source": "뉴스워커",
-      "date": "Thu, 10 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10N2xINThjd0V2bWQ2ZmM5WHZFcFVzdU5GNFhKcFF6SUQ2VDZEOXlRVDByTWhEMHVzeXpIRTNqM2hxWFJJREwwT1kxMmk0MGFwUlM2NlJBMmVWR25WbUhJOHhrZk45Q1NaREliMm1xel_SAXRBVV95cUxQVEIyRlhmMFFRci1lU0xZcDRLN1d0UzRQRUZ2SExWODZLWW0yX0ZQemdPRlRDUGtfOVpKUG5CbDh2TXpSYWxNLUhMSXQzUW5DNFVTLVZrb1BXWndVS2NiQTlfUjBxbkxzekZXZEg4d3NuVEZoNg?oc=5"
+      "title": "계룡시, 시민 참여형 환경교육으로 탄소중립 실천 확산 - 뉴스1",
+      "source": "뉴스1",
+      "date": "Fri, 11 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzM3J2NDlKaGxhOGFMb2IzSmpBanJuQzByVy0tczZkdzk0ajRaTFRtemNsXzdNS1c5TVNjMG5BUFpwQVNHRm84eHBUV2RQSmdlMEFLMUhKUGN4TnVZZ0Z2Tg?oc=5"
     }
   ],
-  "fact": "전 세계 플라스틱의 약 9%만이 실제로 재활용되고 있습니다."
+  "fact": "태양광 발전 비용은 지난 10여 년간 큰 폭으로 하락해 여러 지역에서 가장 저렴한 전력원 중 하나가 되었습니다."
 }
