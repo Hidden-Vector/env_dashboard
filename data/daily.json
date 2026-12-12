@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T20:23:19.954099+09:00",
-  "generated_at_display": "2026-12-11 20:23 KST",
+  "generated_at": "2026-12-12T20:42:36.097060+09:00",
+  "generated_at_display": "2026-12-12 20:42 KST",
   "world_co2": {
     "value": null,
     "delta": "세계 배출량은 Carbon Monitor/Climate TRACE 등 외부 소스 연동 필요 (README 참고)",
@@ -12,9 +12,9 @@
     "unit": "만 톤"
   },
   "air": {
-    "pm10": 14,
-    "pm25": 10,
-    "cai": "좋음",
+    "pm10": 34,
+    "pm25": 22,
+    "cai": "보통",
     "sido": "대구 동구(신암동)"
   },
   "news": [
@@ -27,17 +27,24 @@
     },
     {
       "tag": "환경뉴스",
-      "title": "계룡시, 시민 참여형 환경교육으로 탄소중립 실천 확산 - 글로벌뉴스통신GNA",
-      "source": "글로벌뉴스통신GNA",
-      "date": "Fri, 11 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UMUlSTEx5R05SbHc0WktYbUp0aUxZUFdpdWFyZVJWdzh5YWxidXpCcHF1bHVmMUNKM1BNc09pUEpWb0V3WFF6OXF0bklNVGhGNi1QZ1lxWVhITXZYWDBmUG8wcnNCRUstdF9OOWpEQlV5amot?oc=5"
+      "title": "폐 키보드 새활용·정크아트로 배운 탄소중립… 계룡시 환경교육에 3656명 참여 - 한국NGO신문",
+      "source": "한국NGO신문",
+      "date": "Sat, 12 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05bUViLVNxOVBuMjZtamtYYkN5VlNYZkdGNWRpTUU3aC11dFhOWllCRkNHMFN3X2tXVEV2eUt4Z1IzTEtoci1PM0FuNVAzNlh3ZTlIMzhabUZRQXN3Z3Q5YzlQeHJ0ZThJ?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "계룡시, 시민 참여형 환경교육으로 탄소중립 실천 확산 - 대전시티저널",
-      "source": "대전시티저널",
+      "title": "경기도의회 도시환경위원회, 탄소중립·재생에너지 현장 점검…“도민 체감형 친환경 에너지 정책 모색” - 경기도뉴스포털",
+      "source": "경기도뉴스포털",
+      "date": "Tue, 08 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdVROcVRKR3BKR0xZVElqUnU5VjU1aWJLV0RtX1VCR1ZoeDdpM1ZWdmhuOTJtZjVyUFF1RU5xU0FwNnpKREJRZHF5dTdzaHMxUVNTZUVyR0dDblI3SzZYSVQ2OU5ESkpHcEFRU29aNXJGOENJeGY0RGEwbEstNDRtLURWaktDVUlSNTZSag?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "계룡시, 시민 참여형 환경교육으로 탄소중립 실천 확산 - 계룡일보",
+      "source": "계룡일보",
       "date": "Fri, 11 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tWUlvUDRrdl9PZXQtNkpZS1JOUjRNbHhyVHQ4cU5VT01acnlNb2hVdFp1ZDJyaFpLbHBWVzlxTF9pYlNLVTdnOHIyMFk1R1JCWkE2VmhxQjNtekZmOFhzeWFQV3ZvQQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50NGRIaU50N0kyQWdjd3hwRmc0TllQSXRJMXVHUktUWS1IMk9fZmxMNllKeXlYM3RpdVI0TmtMZDVKZl9fb1A3M09DM2FzSEp4U1g4M09tVUJ1M09mb3BMcHo3czB2Y29MRTRZ0gFuQVVfeXFMTkZyQnRxbFBtRC1EYmNiRlFBTVlfUld2djM2RFpNVm51OWgyUmNUSGJqZmljUlNSUW5SaUVjRHJSOXVjVHFSRWtCeWJKeWE1djdKZmFTaTRyZEk2dkJidUVnclpuNXJhb0RXemFjaWc?oc=5"
     },
     {
       "tag": "환경뉴스",
@@ -48,18 +55,11 @@
     },
     {
       "tag": "환경뉴스",
-      "title": "계룡시, 시민 참여형 환경교육 확대… 탄소중립 실천 기반 강화 - 뉴스인뉴스",
-      "source": "뉴스인뉴스",
-      "date": "Fri, 11 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kX1pvdmJ3V0ZNSVVla0xNQlR2LUV4d3RZNGo0NExwd19vV2lhNXJLcWZXMTEyd2V4XzVndUFyeHFEZmVnWG1mclo0REIyMEV1V2NSMWFONkdDYVVpXy1ldWJVX2dQU0h1RmpkRQ?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "계룡시, 시민 참여형 환경교육으로 탄소중립 실천 확산 - 뉴스1",
-      "source": "뉴스1",
-      "date": "Fri, 11 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzM3J2NDlKaGxhOGFMb2IzSmpBanJuQzByVy0tczZkdzk0ajRaTFRtemNsXzdNS1c5TVNjMG5BUFpwQVNHRm84eHBUV2RQSmdlMEFLMUhKUGN4TnVZZ0Z2Tg?oc=5"
+      "title": "충남녹색환경지원센터, 하수슬러지 감량·자원화 기술 현장 적용...탄소중립 실현 발판 마련 - 메가충청뉴스",
+      "source": "메가충청뉴스",
+      "date": "Sat, 12 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01cWpORFNvTE4tYl9hYlBfNndkaFlpdHRyYjhhMkJsNzVoM05Tb01zd3Z0N2xMaE1iTURFNUYtWHcwQ3hRZzg5Tmk0NE5DY0xDX0ZQUW5HdnRuYzJoYjJBSmtKMnhGZFB6dEE1ag?oc=5"
     }
   ],
-  "fact": "태양광 발전 비용은 지난 10여 년간 큰 폭으로 하락해 여러 지역에서 가장 저렴한 전력원 중 하나가 되었습니다."
+  "fact": "해양은 인간이 배출한 이산화탄소의 상당 부분을 흡수해 해양 산성화를 일으키고 있습니다."
 }
