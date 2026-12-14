@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T18:26:03.436480+09:00",
-  "generated_at_display": "2026-12-13 18:26 KST",
+  "generated_at": "2026-12-14T18:50:31.875802+09:00",
+  "generated_at_display": "2026-12-14 18:50 KST",
   "world_co2": {
     "value": null,
     "delta": "세계 배출량은 Carbon Monitor/Climate TRACE 등 외부 소스 연동 필요 (README 참고)",
@@ -12,54 +12,54 @@
     "unit": "만 톤"
   },
   "air": {
-    "pm10": 33,
-    "pm25": 20,
-    "cai": "보통",
+    "pm10": 6,
+    "pm25": 2,
+    "cai": "정상 수신",
     "sido": "대구 동구(신암동)"
   },
   "news": [
     {
       "tag": "환경뉴스",
-      "title": "탄소중립, 배움에서 실천으로… 계룡시 환경교육에 3656명 참여 - 충남일보",
-      "source": "충남일보",
-      "date": "Sun, 13 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81N1JTWk9JdHVCb1ZpbGo5anlZNWRINDhBM0NKdEtTaUI4TGZITmhWMWp4R1FmZ00zU1BRRGw3MEZYckpUMVUteG1RV1E0dFJ3Q0tqcy1mTGplNC13ZWZZWUtKRXVoY051eGtqdDRxQ0VqNE0?oc=5"
+      "title": "거제시 ‘경남 탄소중립 생활 실천운동’ 시부 1위 - 경남도민일보",
+      "source": "경남도민일보",
+      "date": "Mon, 14 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FX1VTUUgtaHMxYUpURzdUTC1zQ2lGbEM1NFNDbXl5RU9kNUhjV2w2SFVSalpFSHdjMlpWd0xEU28ycFlpNExobkNVRENGVHl3T0hNb3VXa0NOZzI2WS1CT1pEUGpPM3NjV3c?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "아이들이 그린 탄소중립 인천…14~15일 시청서 수상작 전시 - 인천게릴라뉴스",
-      "source": "인천게릴라뉴스",
-      "date": "Sun, 13 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sbS1Tc3F5dkhOTlpfanl4US1wLS1YMzBSUzRySzl6LW5aX1RTLVZ3WkJMTmd6UVhMV2liUnAtME5Zbk0zTFN1ZjA2NEU2QzM1Y3FNZmtEVUNtR2hDN0VWai1aOFdkZms?oc=5"
+      "title": "안산환경재단·안산시탄소중립지원센터, 「2026 안산시 탄소중립 정책포럼 및 시민 교류회」 개최 - 경인신문",
+      "source": "경인신문",
+      "date": "Mon, 14 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHWlh3QUhyRFdZMUVGQmNWVWswRWtoVWdYUnBTQUQ4aVNncHJ0ODJiYlR2TnBMMWVucVRUWGEtWnFWbHNyOXhham92eXpSVUdsaHp5bTZZeDI2c2UzZ2N5RTFxVFdiMU0?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "계룡시 환경교육 성과 자화자찬 넘은 이응우 시장 \"탄소중립 실천은 어디까지 왔나\" - CTN",
-      "source": "CTN",
-      "date": "Sun, 13 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GNkxYQm9lZktnbDAzd0FPWW45aG1tQ0JfWWxnWWNCWVQ2U29PN2FzZXYtWFViYk90enNLekVocWE4TDlpcG9XckNLSjcwQ0pj?oc=5"
+      "title": "안산환경재단, 18일 탄소중립 정책포럼·시민 교류회 개최 - 신아일보",
+      "source": "신아일보",
+      "date": "Mon, 14 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NSFkwMVNrOFUycVdGcjlpRERKRVhQa1I3aXJQZmNHZmlWYks2N2lDdnhDTHpRZlpwV1JKLUlrYUcwcnh0bDd5cVVuMTFxaEtPZmpKTDhCb1RibndPSFdrLXl0NTdqaG1TOEFGcFhNSjM?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "계룡시, 시민 참여형 환경교육으로 탄소중립 실천 확산 - 일간투데이",
+      "title": "광양시환경교육센터, 청소년 100여 명과 함께한 탄소중립 골든벨 - 일간투데이",
       "source": "일간투데이",
-      "date": "Sat, 12 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3RndveUpJeEk1eFZ5d0RCUWoxR1RBdi1mQkRacGdjdFdvSlVweG1oX0lVcWtUblNnWUw1Zk5EMWlrdGdHdzF4MmtnWUVnUDVtRnVTbnpIZ1M3UXNoMnJVTms1UE9BMzNxWEhB?oc=5"
+      "date": "Mon, 14 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLRTgwZy1HM1dDMVJUTGl3U214QVJ5a2tKNEV6eURRY0hqNDJZQUdQVmVwZ1FpV09tVXg4TG5qdi11c2xOUlZPQ1JXaDFsbUJ0ZXZ4M2xYSFhOUTFSN0hZSzRqcXdkLW1SYWtz?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "경기도의회 도시환경위원회, 탄소중립·재생에너지 현장 점검…“도민 체감형 친환경 에너지 정책 모색” - 경기도뉴스포털",
-      "source": "경기도뉴스포털",
-      "date": "Tue, 08 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdVROcVRKR3BKR0xZVElqUnU5VjU1aWJLV0RtX1VCR1ZoeDdpM1ZWdmhuOTJtZjVyUFF1RU5xU0FwNnpKREJRZHF5dTdzaHMxUVNTZUVyR0dDblI3SzZYSVQ2OU5ESkpHcEFRU29aNXJGOENJeGY0RGEwbEstNDRtLURWaktDVUlSNTZSag?oc=5"
+      "title": "광양 청소년 100여 명, 탄소중립 실력 겨뤄…골든벨로 환경의식 높여 - NSP통신",
+      "source": "NSP통신",
+      "date": "Mon, 14 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LVGJ3NnpYbnI5S21jbGprZjFWZFd4Vm03UE10bGVkZGxhY05kbU1zckRGN1ZHZ0pjZjZwdXIxNHk3Sk9lQ21WTWdjdmlXbEc3Q1hhclVrNlZ2NDdBX1RlRQ?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "아이들이 그린 ‘탄소중립 인천’…청년들의 기후행동 영상도 만난다 - 경기신문",
-      "source": "경기신문",
-      "date": "Sun, 13 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HUzcyRlAzZklsZjIyR1prYXR2UVJkSzhqb0plc1FWZE9rcDhFX3NRSS1ta3paQUpEYjVWVUVtbHBZU244NnR5NEw2MUJkTXpBZlZGb2ZZT21ueUlTY3VwYmlB?oc=5"
+      "title": "제주대 RISE 사업단 탄소중립공학 전문 트랙, 한국환경에너지공학회 추계 학술대회 개최 - 지금제주",
+      "source": "지금제주",
+      "date": "Mon, 14 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFWXJLUUxUcGpmMy1JSEt1OWQ5UG9FVHVtTTdOeWRGNksyZWhHX3pVOXRwRG5jZTZDYUJ5UzZTaS00clZmN1FVYVVKeXN6M05TQU9QUTloWDVRMHZ4b3BfYllWUFBfZ3RUT2FiVE1R?oc=5"
     }
   ],
-  "fact": "육류 소비를 줄이는 것은 개인이 실천할 수 있는 가장 효과적인 탄소 저감 방법 중 하나로 꼽힙니다."
+  "fact": "국제사회는 파리협정을 통해 산업화 이전 대비 지구 평균기온 상승을 1.5도 이내로 억제하는 것을 목표로 하고 있습니다."
 }
