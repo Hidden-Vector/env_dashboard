@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T18:50:31.875802+09:00",
-  "generated_at_display": "2026-12-14 18:50 KST",
+  "generated_at": "2026-12-16T00:55:26.198660+09:00",
+  "generated_at_display": "2026-12-16 00:55 KST",
   "world_co2": {
     "value": null,
     "delta": "세계 배출량은 Carbon Monitor/Climate TRACE 등 외부 소스 연동 필요 (README 참고)",
@@ -12,54 +12,54 @@
     "unit": "만 톤"
   },
   "air": {
-    "pm10": 6,
-    "pm25": 2,
-    "cai": "정상 수신",
+    "pm10": 8,
+    "pm25": 7,
+    "cai": "보통",
     "sido": "대구 동구(신암동)"
   },
   "news": [
     {
       "tag": "환경뉴스",
-      "title": "거제시 ‘경남 탄소중립 생활 실천운동’ 시부 1위 - 경남도민일보",
-      "source": "경남도민일보",
-      "date": "Mon, 14 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FX1VTUUgtaHMxYUpURzdUTC1zQ2lGbEM1NFNDbXl5RU9kNUhjV2w2SFVSalpFSHdjMlpWd0xEU28ycFlpNExobkNVRENGVHl3T0hNb3VXa0NOZzI2WS1CT1pEUGpPM3NjV3c?oc=5"
+      "title": "학생이 주도하는 탄소중립…실천 중심 환경교육 확산 - 에너지신문",
+      "source": "에너지신문",
+      "date": "Tue, 15 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ncnZkSHR5NjdBb29kU1ZERktJLWl4LTQ2NnpEWDZXdnRocDZsVWlDVUdnX0FXQWp0WmNiTkdfbnpKQy05ZU1NbEJ2ckJXdVpYaTZoVDlhXzk4Sm5OQUNLUmZuRnBncXpPZzhQWlN2eGUtdw?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "안산환경재단·안산시탄소중립지원센터, 「2026 안산시 탄소중립 정책포럼 및 시민 교류회」 개최 - 경인신문",
-      "source": "경인신문",
+      "title": "광양시환경교육센터, 탄소중립 골든벨로 미래세대 환경교육 강화 - 매일일보",
+      "source": "매일일보",
       "date": "Mon, 14 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHWlh3QUhyRFdZMUVGQmNWVWswRWtoVWdYUnBTQUQ4aVNncHJ0ODJiYlR2TnBMMWVucVRUWGEtWnFWbHNyOXhham92eXpSVUdsaHp5bTZZeDI2c2UzZ2N5RTFxVFdiMU0?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLWl9xbVVQbERKLXBLWXBCOURQczJGNVV3dXp3bTF1MVF5MThGU3IyUThnaGRZTTJhcE96SEMzbHEtRkxRNmFseldCVXhCSnJkYmtTT2VPaE8tLXdiRTlxaXIzQnY?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "안산환경재단, 18일 탄소중립 정책포럼·시민 교류회 개최 - 신아일보",
-      "source": "신아일보",
-      "date": "Mon, 14 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NSFkwMVNrOFUycVdGcjlpRERKRVhQa1I3aXJQZmNHZmlWYks2N2lDdnhDTHpRZlpwV1JKLUlrYUcwcnh0bDd5cVVuMTFxaEtPZmpKTDhCb1RibndPSFdrLXl0NTdqaG1TOEFGcFhNSjM?oc=5"
+      "title": "‘탄소중립 선도’ 해남군, 대통령표창 쾌거 - 전남타임스",
+      "source": "전남타임스",
+      "date": "Tue, 15 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYV0pRYTJubUhBQm5EOGR3NjF2WHZRdTVwQUozcGtpQmNmNmdqb3JMcmFFc29IM2xTNWFtZ3ZYZzREV2pycEtDdFJpZlVJODBDQ05kbDQ4YWx0RzFXWmxyZjVPRzc5OU0?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "광양시환경교육센터, 청소년 100여 명과 함께한 탄소중립 골든벨 - 일간투데이",
-      "source": "일간투데이",
-      "date": "Mon, 14 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLRTgwZy1HM1dDMVJUTGl3U214QVJ5a2tKNEV6eURRY0hqNDJZQUdQVmVwZ1FpV09tVXg4TG5qdi11c2xOUlZPQ1JXaDFsbUJ0ZXZ4M2xYSFhOUTFSN0hZSzRqcXdkLW1SYWtz?oc=5"
+      "title": "노원환경재단, 환경기반 구축 10년…탄소중립 사회전환 본격 추진 - 산경일보",
+      "source": "산경일보",
+      "date": "Tue, 15 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SQ185U1hPSXB1NUVVZHA5b0VEbWxmdFV6MlFjdVBQN3JGTjFBWFBmdVhoRzdCV3RIamthb0lvTXQ0dkYyTjR2NjhlUUVleGlzczZSRXJWRUEzNTFxSHl3R2N0NWNnc1NENXpOU19zS08?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "광양 청소년 100여 명, 탄소중립 실력 겨뤄…골든벨로 환경의식 높여 - NSP통신",
-      "source": "NSP통신",
-      "date": "Mon, 14 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LVGJ3NnpYbnI5S21jbGprZjFWZFd4Vm03UE10bGVkZGxhY05kbU1zckRGN1ZHZ0pjZjZwdXIxNHk3Sk9lQ21WTWdjdmlXbEc3Q1hhclVrNlZ2NDdBX1RlRQ?oc=5"
+      "title": "2040년 온실가스 최대 80% 감축…정부, 중장기 환경정책 청사진 마련 - 전기신문",
+      "source": "전기신문",
+      "date": "Tue, 15 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4ySUFLOW1MVmFoZ0p5UjdvTWlhNThfUkxyQ09ybjVNTDRPOEcyWlpXLW9xSjVINkdPdW9pTHBWNGZmQWdjYjQ3U0c3eDB1VWgwLUNmalFXVWxLbmlBQUg2d1NjNEF3OEtGMjEwR9IBcEFVX3lxTFBJUnpyZkhYb0k4VkI4b3k2eTJBOFluVHJlYlVHZjQ1ZWRIMlNfNkdxeGRtZmozSkZhXzhKd2U0VVRTNFdMZ3JlamNheFYxTGFkbkVpQ3NXUTR3SEszbVVkUUJsOHJ1dUNUaDhobjJMbGM?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "제주대 RISE 사업단 탄소중립공학 전문 트랙, 한국환경에너지공학회 추계 학술대회 개최 - 지금제주",
-      "source": "지금제주",
-      "date": "Mon, 14 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFWXJLUUxUcGpmMy1JSEt1OWQ5UG9FVHVtTTdOeWRGNksyZWhHX3pVOXRwRG5jZTZDYUJ5UzZTaS00clZmN1FVYVVKeXN6M05TQU9QUTloWDVRMHZ4b3BfYllWUFBfZ3RUT2FiVE1R?oc=5"
+      "title": "식물성 식재료로 배우는 탄소중립… 인천환경공단, 장애인과 함께하는 비건 요리체험 - 복지투데이",
+      "source": "복지투데이",
+      "date": "Tue, 15 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CZThNdzQzOGdUUUs2ZHJTY3BQYmtXUEI3U0piRXV2NnUwRC0zYkptQ2xRYUhvcHBxLU44akVpZU0waEJDX2tkc2x3Y1liSm4wNm45OC1PakRsNVo4OUVlMEltdEVFYXNJME9zSw?oc=5"
     }
   ],
-  "fact": "국제사회는 파리협정을 통해 산업화 이전 대비 지구 평균기온 상승을 1.5도 이내로 억제하는 것을 목표로 하고 있습니다."
+  "fact": "이산화탄소는 대기 중에 배출된 뒤 수백 년간 머무를 수 있어, 오늘 줄인 배출량의 효과는 수십 년 뒤에야 기후에 반영되기 시작합니다."
 }
