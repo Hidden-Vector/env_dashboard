@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T00:55:26.198660+09:00",
-  "generated_at_display": "2026-12-16 00:55 KST",
+  "generated_at": "2026-12-16T18:42:16.649526+09:00",
+  "generated_at_display": "2026-12-16 18:42 KST",
   "world_co2": {
     "value": null,
     "delta": "세계 배출량은 Carbon Monitor/Climate TRACE 등 외부 소스 연동 필요 (README 참고)",
@@ -12,12 +12,40 @@
     "unit": "만 톤"
   },
   "air": {
-    "pm10": 8,
-    "pm25": 7,
+    "pm10": 6,
+    "pm25": 6,
     "cai": "보통",
     "sido": "대구 동구(신암동)"
   },
   "news": [
+    {
+      "tag": "환경뉴스",
+      "title": "[한국환경정보연구센터] 탄소중립 건물에너지 전문가 양성과정 추진 - 워터저널",
+      "source": "워터저널",
+      "date": "Tue, 15 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhRjZ1M3pBNHl1M1pIWjVsWDlXV3Y0TUJlLThnODgtejMxelZoTEZOSG5DRHdVMGtKSUxLdFFYV0NSSDJBWXhSWk5XWTRnZmhnYm9iOHY3Sk5RSmhxVUNvaHRJYXdxUlNKRHNaeUF0cTB1QdIBdkFVX3lxTFB1U2Q3N2x2cFUyejRiWFBuMm1OQ3JpV2pNTWg0ZkZLYW1fUlV1RXNUTFFJdzhVN1E2TXR5TzhETjF6QUNHRDQ4VTkyN3RkRUlEeHBnbHpXZEFfUDJnUlpVRU5lLWlmR3pjdnd4SjBDTGNKOUlFbHc?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "[김정여 칼럼, 생활속 탄소중립 실천 70] 초등학교 돌봄수업 환경지킴이반 -더 늦기 전에 탄소중립! 나와 내 자식을 지켜요- - SDG뉴스",
+      "source": "SDG뉴스",
+      "date": "Wed, 16 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRTFM1UEVaTDc5U3lMWlVmR1RDZnFiZzBvc0JsQ0dyTF9NYkY2NDlkOG5YSDBaakZWcDdSVS02dHZvS0FiVlFKa2E3T1ZrZlpRM3VkUy10eVBqajA1WGhHVjdtbWdqcmPSAWtBVV95cUxPdmNzcXJWOFhCa3BfemZSb1hkaUlsejZNdzNqUW91UjVXUzRpdWJhbTE3b0RKa0cwUWdySVdZdXlWRC1HaFZCSUMyTG5sbVBZRng4ZDVDT2UzWllPODF6YU1oYTBPUHRaRWgwUQ?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "인천산림조합·온해피, 탄소중립 실천·산림환경 보전 ‘맞손’ - 경기일보",
+      "source": "경기일보",
+      "date": "Wed, 16 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAteElaUUlYUnM4aE80aVp3RXFVOHp6YWF5RzJic1NSYkVhVXB2SG42TllpdEczVWZzRWhIcmotZG13V04xY1NMRFhTb2c0aXhFaXE2Y2NvZl9QQ28?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "익산시도시관리공단 생활 속 탄소중립 실천 앞장 - 전북제일신문",
+      "source": "전북제일신문",
+      "date": "Wed, 16 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wV1h5NUJJSnpNZ2JNd1VUN3RLNGZIWWI2ZjZmQjRWbjlPYUhEUW8ySFpWVnJjQnFFYUs3Y0tfV0RYUFFKNEJBdFkxblQ1NElrLVhMWDdnRm5KVW9tcU5TbmUyM3V6VnZ4MXc?oc=5"
+    },
     {
       "tag": "환경뉴스",
       "title": "학생이 주도하는 탄소중립…실천 중심 환경교육 확산 - 에너지신문",
@@ -27,38 +55,10 @@
     },
     {
       "tag": "환경뉴스",
-      "title": "광양시환경교육센터, 탄소중립 골든벨로 미래세대 환경교육 강화 - 매일일보",
-      "source": "매일일보",
-      "date": "Mon, 14 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLWl9xbVVQbERKLXBLWXBCOURQczJGNVV3dXp3bTF1MVF5MThGU3IyUThnaGRZTTJhcE96SEMzbHEtRkxRNmFseldCVXhCSnJkYmtTT2VPaE8tLXdiRTlxaXIzQnY?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "‘탄소중립 선도’ 해남군, 대통령표창 쾌거 - 전남타임스",
-      "source": "전남타임스",
-      "date": "Tue, 15 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYV0pRYTJubUhBQm5EOGR3NjF2WHZRdTVwQUozcGtpQmNmNmdqb3JMcmFFc29IM2xTNWFtZ3ZYZzREV2pycEtDdFJpZlVJODBDQ05kbDQ4YWx0RzFXWmxyZjVPRzc5OU0?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "노원환경재단, 환경기반 구축 10년…탄소중립 사회전환 본격 추진 - 산경일보",
-      "source": "산경일보",
-      "date": "Tue, 15 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SQ185U1hPSXB1NUVVZHA5b0VEbWxmdFV6MlFjdVBQN3JGTjFBWFBmdVhoRzdCV3RIamthb0lvTXQ0dkYyTjR2NjhlUUVleGlzczZSRXJWRUEzNTFxSHl3R2N0NWNnc1NENXpOU19zS08?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "2040년 온실가스 최대 80% 감축…정부, 중장기 환경정책 청사진 마련 - 전기신문",
-      "source": "전기신문",
-      "date": "Tue, 15 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4ySUFLOW1MVmFoZ0p5UjdvTWlhNThfUkxyQ09ybjVNTDRPOEcyWlpXLW9xSjVINkdPdW9pTHBWNGZmQWdjYjQ3U0c3eDB1VWgwLUNmalFXVWxLbmlBQUg2d1NjNEF3OEtGMjEwR9IBcEFVX3lxTFBJUnpyZkhYb0k4VkI4b3k2eTJBOFluVHJlYlVHZjQ1ZWRIMlNfNkdxeGRtZmozSkZhXzhKd2U0VVRTNFdMZ3JlamNheFYxTGFkbkVpQ3NXUTR3SEszbVVkUUJsOHJ1dUNUaDhobjJMbGM?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "식물성 식재료로 배우는 탄소중립… 인천환경공단, 장애인과 함께하는 비건 요리체험 - 복지투데이",
-      "source": "복지투데이",
-      "date": "Tue, 15 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CZThNdzQzOGdUUUs2ZHJTY3BQYmtXUEI3U0piRXV2NnUwRC0zYkptQ2xRYUhvcHBxLU44akVpZU0waEJDX2tkc2x3Y1liSm4wNm45OC1PakRsNVo4OUVlMEltdEVFYXNJME9zSw?oc=5"
+      "title": "익산도시공단, 탄소중립 실천 친환경 경영 앞장 - 전북도민일보",
+      "source": "전북도민일보",
+      "date": "Wed, 16 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UN2tLVEV5bGVSRzdBc1BIRzgtM2h2NFNHeTFreTQ3TlVnbzNQYVRERzhVWW01WTd5VlBFdXRDZWZUREZUMDA4V3RUS19NQkp3MGpCZFduTnNNQjFzcGZzZTFhTGI0LUVJb0tB?oc=5"
     }
   ],
   "fact": "이산화탄소는 대기 중에 배출된 뒤 수백 년간 머무를 수 있어, 오늘 줄인 배출량의 효과는 수십 년 뒤에야 기후에 반영되기 시작합니다."
