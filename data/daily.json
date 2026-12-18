@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T11:02:32.441690+09:00",
-  "generated_at_display": "2026-12-17 11:02 KST",
+  "generated_at": "2026-12-18T10:13:25.595296+09:00",
+  "generated_at_display": "2026-12-18 10:13 KST",
   "world_co2": {
     "value": null,
     "delta": "세계 배출량은 Carbon Monitor/Climate TRACE 등 외부 소스 연동 필요 (README 참고)",
@@ -12,25 +12,32 @@
     "unit": "만 톤"
   },
   "air": {
-    "pm10": 12,
-    "pm25": 11,
-    "cai": "좋음",
+    "pm10": null,
+    "pm25": null,
+    "cai": "수집 실패: <urlopen error timed out>",
     "sido": "대구 동구(신암동)"
   },
   "news": [
     {
       "tag": "환경뉴스",
-      "title": "(최인식 AI경영이야기) 2040 탄소중립, 환경정의 넘어 환경복지로…AI·원전·산업전환 없는 녹색국가의 미래는 없다 - 한국소통저널",
-      "source": "한국소통저널",
+      "title": "[세계, 심층기획 下] 2030년 우리가 살아갈 세상 “탄소중립은 어떻게 일상이 되는가” - 데일리환경",
+      "source": "데일리환경",
       "date": "Thu, 17 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55MDNIMldIbDZ0MHgwRjRFRDlHWTVrekViRklLREUydTYyQmdBenlTRHFsdDQyVTlUX1VDTWFCUERoRjF1ZWVNQ3FGQVV6amZJS1dNcmpJRDB4bGw4WGlqTTVOSWlWUi1I?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lVFJpN3QwMGVORWlZdGlOd2FUMHdOZGVCQmRsbjlLWGFMZm1JbUozalhZQzIwSktPblZTdWxReDBpZVpjUW45ZHZZMDd5WUxYMHZYUGtfdWM0OThMcXU2MnFTYw?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "고흥교육지원청, 주방에서 시작하는 탄소중립 실천 - 호남교육신문",
-      "source": "호남교육신문",
+      "title": "[특별 기고] 2027년을 ‘학교 온실가스 감축의 원년’으로 - 굿모닝충청",
+      "source": "굿모닝충청",
       "date": "Thu, 17 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wT0g2bHViNE5nNGlqa1YzQ0VNeW0wQVZzclhkVEZRSjhiank4MjU0ZU1HNFAxakRqVGU4R3AyN01kWWdJLWRpZFF4VVlFSUhEV1U3RmlYLU1GNzVRcUxYVDVDNnhhYUE1VTNJcw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjazBHSEdBc0NTMTJ1WlEwUHVzQTMxdXJ3RlQ1Ym94THV1bXJlUHpfSmh6OUNqOWw5NWRJbWNJaXh1ckRQekpsT2dYNmdCNm1Gejc1TlNyaTNZWHloS1lhNTA4ODVhdGkzNDg4RlFsay1mUQ?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "서초구, 생활 속 탄소중립 실천 앞장...`가치(GACE) 우수상` 수상 - 시사일보",
+      "source": "시사일보",
+      "date": "Thu, 17 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9NTGg3U3ZNcXRUS1djSXlfMmFES2V2X09DSjVWYWJfcnZtXzdtNkktYWlSZHBaUThZTjFBY2YtRHllUEFUTUxncTc1SEk?oc=5"
     },
     {
       "tag": "환경뉴스",
@@ -41,25 +48,18 @@
     },
     {
       "tag": "환경뉴스",
+      "title": "인천환경공단, 장애인과 함께하는 탄소중립 식탁 - 애드뉴스인천",
+      "source": "애드뉴스인천",
+      "date": "Thu, 17 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tanIxRE84RXA2SFFFekRXM0FLVjN0VTk2ZVk0TFhSMk9fMHYzUVhPaG1SR0loLU9vM3NJQWo4aFBDRmZONWgyTVJyUDJvZGxqQmJJeU1kdEduQkR1Uy1WTmlabUVGSXFMMlJz?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
       "title": "광양시환경교육센터, 탄소중립 골든벨로 미래세대 환경교육 강화 - 매일일보",
       "source": "매일일보",
       "date": "Mon, 14 Dec 2026",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLWl9xbVVQbERKLXBLWXBCOURQczJGNVV3dXp3bTF1MVF5MThGU3IyUThnaGRZTTJhcE96SEMzbHEtRkxRNmFseldCVXhCSnJkYmtTT2VPaE8tLXdiRTlxaXIzQnY?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "[김정여 칼럼, 생활속 탄소중립 실천 70] 초등학교 돌봄수업 환경지킴이반 -더 늦기 전에 탄소중립! 나와 내 자식을 지켜요- - SDG뉴스",
-      "source": "SDG뉴스",
-      "date": "Wed, 16 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRTFM1UEVaTDc5U3lMWlVmR1RDZnFiZzBvc0JsQ0dyTF9NYkY2NDlkOG5YSDBaakZWcDdSVS02dHZvS0FiVlFKa2E3T1ZrZlpRM3VkUy10eVBqajA1WGhHVjdtbWdqcmPSAWtBVV95cUxPdmNzcXJWOFhCa3BfemZSb1hkaUlsejZNdzNqUW91UjVXUzRpdWJhbTE3b0RKa0cwUWdySVdZdXlWRC1HaFZCSUMyTG5sbVBZRng4ZDVDT2UzWllPODF6YU1oYTBPUHRaRWgwUQ?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "인천산림조합 - NGO 온해피, 기후위기 대응 · 탄소중립 실천 위한 업무협약 체결 - 인천in 시민의 손으로 만드는 인터넷신문",
-      "source": "인천in 시민의 손으로 만드는 인터넷신문",
-      "date": "Thu, 17 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wRFgzWVZjdDQ0ZzR0ZC0wZ243ZFlTUW9SU2kyOUZVTG1HTVJUNXc0SDNvdTREQWNxMDdYcFFadEJPU3MwWkNnWml4V2JDLUY4YWZ5a0NuaEZlcFY4MEZua2duRUtOcEVsOExxWA?oc=5"
     }
   ],
-  "fact": "전 세계 온실가스 배출량의 약 4분의 1은 식량 생산 과정에서 발생합니다."
+  "fact": "산업화 이전 대비 대기 중 이산화탄소 농도는 약 50% 증가했습니다."
 }
