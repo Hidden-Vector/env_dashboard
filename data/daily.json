@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T10:13:25.595296+09:00",
-  "generated_at_display": "2026-12-18 10:13 KST",
+  "generated_at": "2026-12-19T10:00:53.776193+09:00",
+  "generated_at_display": "2026-12-19 10:00 KST",
   "world_co2": {
     "value": null,
     "delta": "세계 배출량은 Carbon Monitor/Climate TRACE 등 외부 소스 연동 필요 (README 참고)",
@@ -14,30 +14,23 @@
   "air": {
     "pm10": null,
     "pm25": null,
-    "cai": "수집 실패: <urlopen error timed out>",
+    "cai": "수집 실패: timed out",
     "sido": "대구 동구(신암동)"
   },
   "news": [
+    {
+      "tag": "환경뉴스",
+      "title": "기성초등학교, 블루카본리더즈 탄소중립 생활실천 환경동아리 ‘우수동아리’ 선정 - 울진투데이",
+      "source": "울진투데이",
+      "date": "Fri, 18 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jd1Z1V3lKZE9JOHVMODFINzEwU3p1dEJyNTNwb254S2dhLXgzbTRUNG9ac0NiSERrNmxTR1Zmazd3MWxaT3hldTM4QncyLWJBeFFTbUlhbU1BZ3VlbWdmT2tlbFgyZWhvcHZv?oc=5"
+    },
     {
       "tag": "환경뉴스",
       "title": "[세계, 심층기획 下] 2030년 우리가 살아갈 세상 “탄소중립은 어떻게 일상이 되는가” - 데일리환경",
       "source": "데일리환경",
       "date": "Thu, 17 Dec 2026",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lVFJpN3QwMGVORWlZdGlOd2FUMHdOZGVCQmRsbjlLWGFMZm1JbUozalhZQzIwSktPblZTdWxReDBpZVpjUW45ZHZZMDd5WUxYMHZYUGtfdWM0OThMcXU2MnFTYw?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "[특별 기고] 2027년을 ‘학교 온실가스 감축의 원년’으로 - 굿모닝충청",
-      "source": "굿모닝충청",
-      "date": "Thu, 17 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjazBHSEdBc0NTMTJ1WlEwUHVzQTMxdXJ3RlQ1Ym94THV1bXJlUHpfSmh6OUNqOWw5NWRJbWNJaXh1ckRQekpsT2dYNmdCNm1Gejc1TlNyaTNZWHloS1lhNTA4ODVhdGkzNDg4RlFsay1mUQ?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "서초구, 생활 속 탄소중립 실천 앞장...`가치(GACE) 우수상` 수상 - 시사일보",
-      "source": "시사일보",
-      "date": "Thu, 17 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9NTGg3U3ZNcXRUS1djSXlfMmFES2V2X09DSjVWYWJfcnZtXzdtNkktYWlSZHBaUThZTjFBY2YtRHllUEFUTUxncTc1SEk?oc=5"
     },
     {
       "tag": "환경뉴스",
@@ -48,18 +41,25 @@
     },
     {
       "tag": "환경뉴스",
-      "title": "인천환경공단, 장애인과 함께하는 탄소중립 식탁 - 애드뉴스인천",
-      "source": "애드뉴스인천",
-      "date": "Thu, 17 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tanIxRE84RXA2SFFFekRXM0FLVjN0VTk2ZVk0TFhSMk9fMHYzUVhPaG1SR0loLU9vM3NJQWo4aFBDRmZONWgyTVJyUDJvZGxqQmJJeU1kdEduQkR1Uy1WTmlabUVGSXFMMlJz?oc=5"
+      "title": "임실군, 탄소중립 실천 위한 환경교육강사 운영 업무협약 체결 - 전라매일",
+      "source": "전라매일",
+      "date": "Fri, 18 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51aHBKS2w4SHdKQ3dJdW1UQ2ZHVnVwcmMxSU45ZENzUEl4dzJGS2x3cDZTQjNGZXU0a3RpQnhhUGtnWlZSMTUyM3VWUWpyQUhpOGc?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "광양시환경교육센터, 탄소중립 골든벨로 미래세대 환경교육 강화 - 매일일보",
-      "source": "매일일보",
-      "date": "Mon, 14 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLWl9xbVVQbERKLXBLWXBCOURQczJGNVV3dXp3bTF1MVF5MThGU3IyUThnaGRZTTJhcE96SEMzbHEtRkxRNmFseldCVXhCSnJkYmtTT2VPaE8tLXdiRTlxaXIzQnY?oc=5"
+      "title": "한중일, 탄소중립·자원순환 머리 맞댄다…환경산업 협력 모색 - 아시아투데이",
+      "source": "아시아투데이",
+      "date": "Fri, 18 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5Y2paUW5RelozZTh1SDctemgwTjhwYTUtQXFpX0ZnTEk0RV9JYlFPaFVZc2VxNFRWRmVnZGFVV2JUeE1FRlk4aVhHUkRqbWloU2xwcDhFb3pVT0g0WUh6cU15ZnN4R0d0TFFKRThB?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "[기후부] 탄소중립부터 자연회복·순환경제까지 한중일 환경산업 협력 모색 - 워터저널",
+      "source": "워터저널",
+      "date": "Fri, 18 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vc1g3cHdJckNhTHpGWC12OVFUZjFreVhHa2NxTC1pTFg5cHZXY1hyQXhTX3VNREItcUplT2NSTjNHdmV5MVVoREt3dEFscmRBRDJpNHNHbWdGc0lGcG1DMmp3WFdILVBudGo1VlVZX0pNQdIBdkFVX3lxTE4tNXFsNjZTQkVULWZ4Z1RqVV94dFExSU4tbnBLUy1xSnVnX0pSWVlVVVRZWjBmWmtnWmFxMFlHejdiV09KeWxMbFJsN1NCdWdNQzdCUld0VGRlaFhIVGM2VXU2c3FYMG9nUzIzNEpIQzdPaWJ6X0E?oc=5"
     }
   ],
-  "fact": "산업화 이전 대비 대기 중 이산화탄소 농도는 약 50% 증가했습니다."
+  "fact": "나무 한 그루는 평균적으로 1년에 약 20~25kg의 이산화탄소를 흡수합니다."
 }
