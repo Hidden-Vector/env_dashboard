@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T09:29:17.050424+09:00",
-  "generated_at_display": "2026-12-20 09:29 KST",
+  "generated_at": "2026-12-21T09:54:49.876862+09:00",
+  "generated_at_display": "2026-12-21 09:54 KST",
   "world_co2": {
     "value": null,
     "delta": "세계 배출량은 Carbon Monitor/Climate TRACE 등 외부 소스 연동 필요 (README 참고)",
@@ -12,12 +12,26 @@
     "unit": "만 톤"
   },
   "air": {
-    "pm10": 20,
-    "pm25": 17,
+    "pm10": 23,
+    "pm25": 16,
     "cai": "좋음",
     "sido": "대구 동구(신암동)"
   },
   "news": [
+    {
+      "tag": "환경뉴스",
+      "title": "양평군, GACE 심포지엄 우수상 수상…기후 적응·탄소중립 성과 - 팔당유역신문",
+      "source": "팔당유역신문",
+      "date": "Sun, 20 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1U1hoR3VTZXFWM0x5cmtkMzc1Q2VuNnhaTVZuNlRGTTBKZlU5STZkQjR5V0JxRWRyZ1FVR2pSSmJHbzgydDRkZVdqUUE2WGFXYXJkY3lMdnoxUWRGYVRSTzBIWmZoM1R0Szkw?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "안산시, '2026년 안산시 탄소중립 정책포럼 및 시민교류회' 개최 - 매일일보",
+      "source": "매일일보",
+      "date": "Sun, 20 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pR3QyMDJpLU1fN1FGaDdaUUtaY2wxVmp4VFlKekVRMmQwRnBxTDJhQUMta096LV8xTWJQVmRwR1FfODlxMEctZU1hV2ptN0x0U1UzVVFBMUtIckgyU2ZWR0NVWDU?oc=5"
+    },
     {
       "tag": "환경뉴스",
       "title": "[세계, 심층기획 下] 2030년 우리가 살아갈 세상 “탄소중립은 어떻게 일상이 되는가” - 데일리환경",
@@ -27,39 +41,25 @@
     },
     {
       "tag": "환경뉴스",
-      "title": "학생이 주도하는 탄소중립…실천 중심 환경교육 확산 - 에너지신문",
-      "source": "에너지신문",
-      "date": "Tue, 15 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45QnRXa2ttYlgxNzBpUkNieEFDVmVGU2ZuakRfT0FualJmMC1rRG5UbzZTQ3RqYUg0cTB5MzZBMEE3Q0dDakw2RVFaUnNPQ3NoQmE3cndFakV5RUhZTTU0a1JtWjllTkNuZTBIczF2bTU?oc=5"
+      "title": "대전 서구, 환경교육 성과 공유…탄소중립 실천 기반 넓힌다 - 충청매일",
+      "source": "충청매일",
+      "date": "Sun, 20 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ycEtuNHVOb2ZuUmNtbVMydVBadXJKTTdTOENRUW1IOVN4ZjVRc1BlcklwbVFaaXRfZ29rRXRmYzNIUk5rRDRrdlUtQl82cFIxSl9ZWkxFRG9tUU1uYjFxMnpMc0lqLXV2R3c?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "예산군, 2025년 공직자 탄소중립 이행 환경교육 실시 - 홍성신문",
-      "source": "홍성신문",
-      "date": "Sat, 19 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OTElGcG9CNmltT1pxQWZid2RTei1QWnFBTG1MRmtGUmxRZ2g1eFhkM2U5VElhMXhoU0EzdXRXNUVTWjdnMFdMUWNWcWxVMmtYRTFSSWdqdDFldU9PY3lGa3VTb1JNb044ampvMnRaRV9pazJp?oc=5"
+      "title": "임실군, 탄소중립 실천 위한 환경교육강사 운영 업무협약 체결 - 산경일보",
+      "source": "산경일보",
+      "date": "Sun, 20 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JMmcyVmZqTVdtbDdNLVpfWmI2YVdFSm5oanc5SmNOcm1fWFBpQmJaWHF0Z2s3N0o4WGVuS0xQNTI2Y2ZyeHBfdzJhSmk0c2loNVBHNUZ6Ri0zUDFoVkpzVEV6c2tadEVHck5GX0NFSGQ?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "한중일, 탄소중립·자원순환 머리 맞댄다…환경산업 협력 모색 - 아시아투데이",
-      "source": "아시아투데이",
-      "date": "Fri, 18 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5Y2paUW5RelozZTh1SDctemgwTjhwYTUtQXFpX0ZnTEk0RV9JYlFPaFVZc2VxNFRWRmVnZGFVV2JUeE1FRlk4aVhHUkRqbWloU2xwcDhFb3pVT0g0WUh6cU15ZnN4R0d0TFFKRThB?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "韓·中·日, 탄소중립부터 순환경제까지 환경산업 협력 모색 - 인사이트에너지뉴스",
-      "source": "인사이트에너지뉴스",
-      "date": "Thu, 17 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kX2s0ZERnVEdXR0xYYWQtc0dRQWVlRHZpaGR6VGN0X0ZXYXJLbjY2bi1wX0FGVjJERThSb1ZCWGoyWkU0YllwbzdleUxFUUNrTEl5OEE2MXJOeXg1SGUzSlhrN2xKZ2_SAWtBVV95cUxNeml2VXdud3ZoVzBNYjdmb0dEZGhkNlpjX3ZMcGVieHVxTlNJbER2ejFzMUlvQTBsMHFoX0FRN3BwWUIwSmpnZDV3ZHJ4SXV1dmIyVXdDVW9hbTFsLVR2SUx5REpBb2lRS0hJMA?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "광양시환경교육센터, 탄소중립 골든벨로 미래세대 환경교육 강화 - 매일일보",
-      "source": "매일일보",
-      "date": "Mon, 14 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLWl9xbVVQbERKLXBLWXBCOURQczJGNVV3dXp3bTF1MVF5MThGU3IyUThnaGRZTTJhcE96SEMzbHEtRkxRNmFseldCVXhCSnJkYmtTT2VPaE8tLXdiRTlxaXIzQnY?oc=5"
+      "title": "안산시, 시민·기업·학계와 함께 탄소중립 도시 실현 앞장 - 경기in",
+      "source": "경기in",
+      "date": "Sun, 20 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9xaFZUMDBqeldFem5fR29YNERzdFRvNG9ZNlcyUlY1R3h5QUt1RnA3S1FCbTBhaUdoNGlWY3lKM1VGZjQ?oc=5"
     }
   ],
-  "fact": "전 세계 플라스틱의 약 9%만이 실제로 재활용되고 있습니다."
+  "fact": "태양광 발전 비용은 지난 10여 년간 큰 폭으로 하락해 여러 지역에서 가장 저렴한 전력원 중 하나가 되었습니다."
 }
