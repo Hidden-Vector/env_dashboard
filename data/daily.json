@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T12:00:20.359536+09:00",
-  "generated_at_display": "2026-12-22 12:00 KST",
+  "generated_at": "2026-12-23T10:57:11.664841+09:00",
+  "generated_at_display": "2026-12-23 10:57 KST",
   "world_co2": {
     "value": null,
     "delta": "세계 배출량은 Carbon Monitor/Climate TRACE 등 외부 소스 연동 필요 (README 참고)",
@@ -12,32 +12,18 @@
     "unit": "만 톤"
   },
   "air": {
-    "pm10": null,
-    "pm25": null,
-    "cai": "수집 실패: timed out",
+    "pm10": 48,
+    "pm25": 40,
+    "cai": "보통",
     "sido": "대구 동구(신암동)"
   },
   "news": [
     {
       "tag": "환경뉴스",
-      "title": "예천군·김해시 등 6곳 탄소중립 우수 지자체 선정 - 환경일보",
-      "source": "환경일보",
+      "title": "\"탄소중립 실천으로 녹색환경도시 만들어요\" - 울산제일일보",
+      "source": "울산제일일보",
       "date": "Tue, 22 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42V2VxOVdUanVPaEtudnhPZm9TeUIyQVdwVTZrLWpEcDNINFhLNEZ2Tkt4d0t6MUxlYlpCczQwMlB3NGo4ZW5LcE80S1U1X2pUTU15MGotN25RdGpRQ3NvYW0yZFBjSWZW?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "안산환경재단, '2026 안산시 탄소중립 정책포럼' 개최…기업 실천방안 모색 - 매일일보",
-      "source": "매일일보",
-      "date": "Tue, 22 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fcDliV19DQVhydGE1S19sQUtpeHFjaldXZzdRR2p4V051cHFaSG5BaG5fejFIMUFmcE1xLW9rWkU0SEJjQTFwcDZtMmNUNmdsV2FpQWNFMDlpanBkWnpJenB4Y3A?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "안산환경재단, 탄소중립 정책포럼 개최…산업 전환 방안 모색 - 신아일보",
-      "source": "신아일보",
-      "date": "Tue, 22 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Sbm5KNDVHUWJrOGdscHUzZFlpUmF0SmRlaDN3ZG9kOXhObmJOZ180N25wbDd1NDdDUGtKYjhWcUE3UzFGOW05X1FUaEIwR2N1S3dxTUhyM2hlOV9HeGZheWJFSVlROUM4QnZFWmp0WGc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tQU16b1RkVXI3cUE3MFdRQXZJcTVfTGNqYThBYlRaaFpIY0NSTlNHQk90ZXgxZmhZbzRweUtqSnpzMmswTjBDSEJlNXZTNHBaWEJIajdEaWxmem4yWm9UeEgxRHZyQQ?oc=5"
     },
     {
       "tag": "환경뉴스",
@@ -48,18 +34,32 @@
     },
     {
       "tag": "환경뉴스",
-      "title": "안산환경재단 기업·시민 함께 탄소중립 실천 방안 모색 - 뉴스클레임",
-      "source": "뉴스클레임",
-      "date": "Mon, 21 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RTHV1R1lTelRNMURYQkVWZUI1SklaY054N28tWEpJSUY3aUM4RHZTNVRqek9PRU9BLVgzTkMtMVBEVFhweU9ZQmZQMFRZQU5aWUU1djlTNkx5N05QSkpTNjlMaF9kZ3hOcXZzRm5CbW3SAXRBVV95cUxQTkhtNmI1OVhsS2d6ZkFoXzFEUFBxQzE0TDUyMGI5bW1HYi1GWGxldVNWSkFTOUVJYm9ycVBndjcwc1J4MXBwRmJuMGstejM1U0RvalI5aW1Ccm5GTEpsSjJFTTA5MERTU0lqM1BEbmxQM0REYg?oc=5"
+      "title": "의성군, 경북 탄소중립 실천 평가 최우수상 수상 - www.hidomin.com",
+      "source": "www.hidomin.com",
+      "date": "Wed, 23 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzenFqRWRtSmFnSHU2WGtHRmo1dFlhREx5SmJzeVFIRWl1RlR6a3dHRjZtQ2Flc0VJSlJzN2dCb2xtRFViaTFDbHBqUUh1MGNlNXZUTXBIMzlYem5JcVh1SUgyQnEwRTI4NFE?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "안산환경재단, 산업도시 탄소중립 전환 모색… 기업·시민 협력 강화 - 천지일보",
-      "source": "천지일보",
+      "title": "[특집] 2026 환경일보 10대 뉴스··· “기후전환의 갈림길” - 환경일보",
+      "source": "환경일보",
+      "date": "Wed, 23 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11R0xPLWNoVFpCc0VUanRVRDJINmI5SkRhMEJrRjR2dDZvVzNUdWNETTIwN1FEaDl0X3ZJM1VzVTkwZnBlbmJBbzRLSlU4aE9vUVI2WnlxakNJV3ozWnp4ZXNsWU5CaG1L?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "의성군, 경북 탄소중립 실천 평가 ‘최우수상’ 수상 - 경북매일",
+      "source": "경북매일",
+      "date": "Wed, 23 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54MkYyTHJfZ2JrWVl4ZUgtSEV1VkMyWm9hM1kwQU40bWVtNnlUV1Z1YXoxekxNc3pSREdQLXRGWWoyRmc2Rk5ZOUlGRnVTS01fWFZZSmhVMDFJZw?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "탄소중립·환경관리 우수 지방정부 6곳 시상…예천군 대통령상 - 연합뉴스",
+      "source": "연합뉴스",
       "date": "Mon, 21 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96VkJTWnloeHJhTHZ6NDdVdXZvNUdOYzVVUHJaMnJCWFZQOExLYjgzSVRJX0xoRmxGTHgyQlIwcEVTem0yejg2cXJxdG85WERaOXlkSlYxRXVpc3h2dGI5VGVBYnIzRVdWb2c?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tWVVhbkk5SmZrSUpRRXBFblJDU0c0RGh6QnY0eDJpREhzOG1zUkIxSHBjS3NVb2lwT1duejdMUTZrbDlpV21zem5OVDRsWVdyS2l0NnpwYzE1MnfSAWBBVV95cUxOd1lwSzJkNzNySzdocGFFUndUS3kzNVZfR0NhNTNKTmoyMDkwTXcxS1Bpbm5GVFEzQllMeUlOSTFBTEpMeFUwNE9BdFFsSGJ5TEllaGEzZTZJMVNDMWNwenU?oc=5"
     }
   ],
-  "fact": "해양은 인간이 배출한 이산화탄소의 상당 부분을 흡수해 해양 산성화를 일으키고 있습니다."
+  "fact": "육류 소비를 줄이는 것은 개인이 실천할 수 있는 가장 효과적인 탄소 저감 방법 중 하나로 꼽힙니다."
 }
