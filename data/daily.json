@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T10:57:11.664841+09:00",
-  "generated_at_display": "2026-12-23 10:57 KST",
+  "generated_at": "2026-12-24T11:15:09.506560+09:00",
+  "generated_at_display": "2026-12-24 11:15 KST",
   "world_co2": {
     "value": null,
     "delta": "세계 배출량은 Carbon Monitor/Climate TRACE 등 외부 소스 연동 필요 (README 참고)",
@@ -12,18 +12,18 @@
     "unit": "만 톤"
   },
   "air": {
-    "pm10": 48,
-    "pm25": 40,
-    "cai": "보통",
+    "pm10": null,
+    "pm25": null,
+    "cai": "수집 실패: timed out",
     "sido": "대구 동구(신암동)"
   },
   "news": [
     {
       "tag": "환경뉴스",
-      "title": "\"탄소중립 실천으로 녹색환경도시 만들어요\" - 울산제일일보",
-      "source": "울산제일일보",
-      "date": "Tue, 22 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tQU16b1RkVXI3cUE3MFdRQXZJcTVfTGNqYThBYlRaaFpIY0NSTlNHQk90ZXgxZmhZbzRweUtqSnpzMmswTjBDSEJlNXZTNHBaWEJIajdEaWxmem4yWm9UeEgxRHZyQQ?oc=5"
+      "title": "은평구, 주민 주도 탄소중립·환경교육 성과공유회…130여명 참석 - 핀포인트뉴스",
+      "source": "핀포인트뉴스",
+      "date": "Wed, 23 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZVFN3aldBOHpxN1VkZkU1LUpnNlk5bFJ1bndabjUyXzhIdjM5T2Q1SU0yVW9NWGEyYndfQnF5OXMtR2JUMkdqaThEUVBYNDRQN1h2QldSSXZfejhWLTl1cnlmVG9uOVRiMVliVGZXelotWkE?oc=5"
     },
     {
       "tag": "환경뉴스",
@@ -34,24 +34,10 @@
     },
     {
       "tag": "환경뉴스",
-      "title": "의성군, 경북 탄소중립 실천 평가 최우수상 수상 - www.hidomin.com",
-      "source": "www.hidomin.com",
+      "title": "안산환경재단, 제조기업 ESG 교육 4년째 지원… 탄소중립 실천 기반 마련 - 천지일보",
+      "source": "천지일보",
       "date": "Wed, 23 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzenFqRWRtSmFnSHU2WGtHRmo1dFlhREx5SmJzeVFIRWl1RlR6a3dHRjZtQ2Flc0VJSlJzN2dCb2xtRFViaTFDbHBqUUh1MGNlNXZUTXBIMzlYem5JcVh1SUgyQnEwRTI4NFE?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "[특집] 2026 환경일보 10대 뉴스··· “기후전환의 갈림길” - 환경일보",
-      "source": "환경일보",
-      "date": "Wed, 23 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11R0xPLWNoVFpCc0VUanRVRDJINmI5SkRhMEJrRjR2dDZvVzNUdWNETTIwN1FEaDl0X3ZJM1VzVTkwZnBlbmJBbzRLSlU4aE9vUVI2WnlxakNJV3ozWnp4ZXNsWU5CaG1L?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "의성군, 경북 탄소중립 실천 평가 ‘최우수상’ 수상 - 경북매일",
-      "source": "경북매일",
-      "date": "Wed, 23 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54MkYyTHJfZ2JrWVl4ZUgtSEV1VkMyWm9hM1kwQU40bWVtNnlUV1Z1YXoxekxNc3pSREdQLXRGWWoyRmc2Rk5ZOUlGRnVTS01fWFZZSmhVMDFJZw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SUlN0enN2azEtUlVUbVhWX2R1Q0ViU05Ga1NydU5LcV9KMjVLc042TnFFcG9KWkhhNmdDRVU2dnQ2NjMtOWxaVW5XbFZPMU54QVZEbTBDMy1vMkM1aFREaTVOYnczSkVjMWc?oc=5"
     },
     {
       "tag": "환경뉴스",
@@ -59,7 +45,21 @@
       "source": "연합뉴스",
       "date": "Mon, 21 Dec 2026",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tWVVhbkk5SmZrSUpRRXBFblJDU0c0RGh6QnY0eDJpREhzOG1zUkIxSHBjS3NVb2lwT1duejdMUTZrbDlpV21zem5OVDRsWVdyS2l0NnpwYzE1MnfSAWBBVV95cUxOd1lwSzJkNzNySzdocGFFUndUS3kzNVZfR0NhNTNKTmoyMDkwTXcxS1Bpbm5GVFEzQllMeUlOSTFBTEpMeFUwNE9BdFFsSGJ5TEllaGEzZTZJMVNDMWNwenU?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "경북도, 생활 속 기후행동으로 탄소중립 실현 나서 - 환경일보",
+      "source": "환경일보",
+      "date": "Wed, 23 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2ODRqTmZDVjVKbWhPVzFLdThVYUQtTEhfaFo4UjRPMGYtd29HUmxfNlozd2FZNXRzd0xIVU4wRDdqeFdOaGpKTW1obFc2RDBIekM4WWtGQmJNbFN6NlliU1ROU3Zscm5P?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "안산환경재단 탄소중립지원센터 KZ정밀 ESG 교육 지원 - 안산뉴스",
+      "source": "안산뉴스",
+      "date": "Wed, 23 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xLS1SRmVYLVNqbWdNODlyTjZpMXJ2Z0lONWJ4dHJYa3YxTlkzM0VET1lMT2JTVHk3QkdReG5DN2lOamgzNkkwM1BTZGl5eUVBRVI1TDU5WHotRUNIZmo4TXhQWnRPYnBXUUJVRw?oc=5"
     }
   ],
-  "fact": "육류 소비를 줄이는 것은 개인이 실천할 수 있는 가장 효과적인 탄소 저감 방법 중 하나로 꼽힙니다."
+  "fact": "국제사회는 파리협정을 통해 산업화 이전 대비 지구 평균기온 상승을 1.5도 이내로 억제하는 것을 목표로 하고 있습니다."
 }
