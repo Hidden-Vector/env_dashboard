@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T10:11:15.563137+09:00",
-  "generated_at_display": "2026-12-27 10:11 KST",
+  "generated_at": "2026-12-28T10:56:25.070973+09:00",
+  "generated_at_display": "2026-12-28 10:56 KST",
   "world_co2": {
     "value": null,
     "delta": "세계 배출량은 Carbon Monitor/Climate TRACE 등 외부 소스 연동 필요 (README 참고)",
@@ -20,6 +20,34 @@
   "news": [
     {
       "tag": "환경뉴스",
+      "title": "[특별 기획] 아동친화도시의 꿈, 탄소중립 학교로 이어지다 - 굿모닝충청",
+      "source": "굿모닝충청",
+      "date": "Sun, 27 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTkNOYzJNRFJoOW9MX1pUdEcxQjV2S3N5ZnE3R2ZUZlNnZUJBbzRNaks1U2w4TmROcWRsMUxQUGlSVExiUExZVGNrWFFCYmM3NlkzR3htd2tDZ0xhUWdPN2lIWFhBMlNHaFMzRkVqU2NYdw?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "생활 속 환경 개선부터 탄소중립까지…제천시 환경행정 경쟁력 입증 - 중도일보",
+      "source": "중도일보",
+      "date": "Sun, 27 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44N01LaDd2WU5PZi13TVZ2clFQWlhuV2M5SzBONlk3N1FNY3FZc0VXMUNiUmY4eTZDWTgxOXZ1dXhQNHlYOUotSzZISVpqemFlTzB6V1dtRE9LcFNnV1R2R3JMOWY?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "동대문구, 환경보전위원회 열어…2027년 기후환경 정책 방향 논의 - 전국매일신문",
+      "source": "전국매일신문",
+      "date": "Sun, 27 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4ycDRZVVpLTUVEVnJEU2c1VENEQUFoZW1sbGJYdXFCbFRhOTVmRTNRczg2VXVVTTVBM1ZBVHZXbTRrWVFfc0VRckdzWkwxdnZtTUNUdWQ1SVhwVUx4c29udmg4dVdVUUF5eTEyWUF3?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "예천군, 탄소중립·환경관리 평가 2년 연속 우수기관 선정 - 신아일보",
+      "source": "신아일보",
+      "date": "Sun, 27 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96TVhvZmZMa1U1UWNrZXppanExekVqdE9xOEhGdlNHU1I2X2x0dmhLOUhaTzJoYXREcXJtemk3bk1zajM0N3YwNnJmUDVLQ3NUTEVsSjlIQTBhVHFfZG5ZQ3ppNWZLbmwtZ256SkFxY2o?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
       "title": "김산 무안군수, 미래세대 환경교육 강화…탄소중립 실천문화 확산 - 서울경제TV",
       "source": "서울경제TV",
       "date": "Thu, 24 Dec 2026",
@@ -27,39 +55,11 @@
     },
     {
       "tag": "환경뉴스",
-      "title": "기후부, 탄소중립·환경관리 우수 지방정부 6곳 선정 - 전기신문",
-      "source": "전기신문",
-      "date": "Mon, 21 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmWTV2dW9RalkybGtxWWt5UVI4cEVXLVpicU1PV0JUbnJYTV9UYXoybENJbi11ZVRUV1JMbTRqeG5JSl9Cczl5Yk05YjZ6VzRRM1lLbXFRUjBhSFJSUlAtNzNVb2dNeksxWGx4VtIBcEFVX3lxTE9xbHNvNkRZXzZ3aEFUZWdkVDVkMVdqMzY5VDJRYmliT0FZeGgwZ0stM0ZBRnlhM0RYTFluNG94SGlJNHNyZTNWWFFyMjY0RDVRbTBqSjJTMDMyMnQyc01OTHJXTHMwekk1bFFhbUdqdXk?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
       "title": "의성군, ‘경북 탄소중립 실천 평가’ 최우수상…환경행정 4관왕 쾌거 - 영남경제",
       "source": "영남경제",
       "date": "Fri, 25 Dec 2026",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsMGtMelhkVXNuOWJnVjd3LWVDaGY4bXJzQW5zYXJ6c21lSEFsal9zWlFQRVBQRE9ZWElTRVJtOWtrdnd5VFhiVDR2RXlPalE0NjA1OGJiMEZvRmYyelF2amVObEZWTUE?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "고흥교육지원청, “탄소중립, 주방에서 시작합니다” 학부모 환경교육 운영 > 뉴스 - 더코리아",
-      "source": "더코리아",
-      "date": "Fri, 25 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wZlZvakNGNF9WZkIxUG0tckdVWjNKaWZtSnEwQmpWajBuNjFseUFfLTdYam1tbGIzZFdaRWp6ZGxQZHN1Q2x4cW1WVQ?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "탄소중립·환경관리 우수 지방정부 6곳 시상…예천군 대통령상 - 연합뉴스",
-      "source": "연합뉴스",
-      "date": "Mon, 21 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tWVVhbkk5SmZrSUpRRXBFblJDU0c0RGh6QnY0eDJpREhzOG1zUkIxSHBjS3NVb2lwT1duejdMUTZrbDlpV21zem5OVDRsWVdyS2l0NnpwYzE1MnfSAWBBVV95cUxOd1lwSzJkNzNySzdocGFFUndUS3kzNVZfR0NhNTNKTmoyMDkwTXcxS1Bpbm5GVFEzQllMeUlOSTFBTEpMeFUwNE9BdFFsSGJ5TEllaGEzZTZJMVNDMWNwenU?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "주민이 이끄는 녹색 변화…은평구, 탄소중립·환경교육 성과공유회 - newszoom.kr",
-      "source": "newszoom.kr",
-      "date": "Wed, 23 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1EX016c005Q3FESEgxc0VIM3oyVHpERDdNM09lRTZjVGN1SWlsRy0xVGhtSTlDcjJxMUhrNXpldlBNenViSUE?oc=5"
     }
   ],
-  "fact": "전 세계 온실가스 배출량의 약 4분의 1은 식량 생산 과정에서 발생합니다."
+  "fact": "산업화 이전 대비 대기 중 이산화탄소 농도는 약 50% 증가했습니다."
 }
