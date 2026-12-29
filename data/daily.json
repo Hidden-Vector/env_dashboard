@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T10:56:25.070973+09:00",
-  "generated_at_display": "2026-12-28 10:56 KST",
+  "generated_at": "2026-12-29T13:07:22.570951+09:00",
+  "generated_at_display": "2026-12-29 13:07 KST",
   "world_co2": {
     "value": null,
     "delta": "세계 배출량은 Carbon Monitor/Climate TRACE 등 외부 소스 연동 필요 (README 참고)",
@@ -14,37 +14,37 @@
   "air": {
     "pm10": null,
     "pm25": null,
-    "cai": "수집 실패: timed out",
+    "cai": "정상 수신",
     "sido": "대구 동구(신암동)"
   },
   "news": [
+    {
+      "tag": "환경뉴스",
+      "title": "한국표준협회, 국내 최초 탄소중립 시범 검증 완료…국제표준 기반 신뢰성 확보 - 스마트경제",
+      "source": "스마트경제",
+      "date": "Tue, 29 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ROWMyN2wyblNKTDhnM3FxYkVrdjFnQmVkdlpNMjdnSk5QVmRoSFROb28zWExWY2JZZHNZem83aG5WRTJaRWRISFBOLWxsdWF3VDJMclJndkROSGZoQS1LQm9nMklaTUFQb2FTYy1vWE4?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "해양에서 탄소중립 해법 모색…2030년 온실가스 배출량 70% 저감 - 에너지신문",
+      "source": "에너지신문",
+      "date": "Mon, 28 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWNGFYX2hxS29idDMtdDVIQWVMZkRpMDdsWDdwT3plZVQwVjNwajBDdmF4bUpWWlpmSms5bHNMYVRDRnVZYWVWU0VZZTJSd1BKMVFIOG1NVFpwTXBsTlNlckJmQ1AtdFlYSE1hNHduWnFHQQ?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "완주 LH너나들이 작은도서관, 탄소중립 실천 공동체로…전북도 운영평가 우수상 - 더펜뉴스",
+      "source": "더펜뉴스",
+      "date": "Tue, 29 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QaWVwM0xzUWxtcTBRMVJwY3NkVjI4SXpUSFYwcjh4TV9BR2ZDTFBpQmtVN0JqQURESDNXNVM3N0Zab2NRbENSZTVqVHdJeDRlSFpLREdzemRaRDExWnBCbm5wUQ?oc=5"
+    },
     {
       "tag": "환경뉴스",
       "title": "[특별 기획] 아동친화도시의 꿈, 탄소중립 학교로 이어지다 - 굿모닝충청",
       "source": "굿모닝충청",
       "date": "Sun, 27 Dec 2026",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTkNOYzJNRFJoOW9MX1pUdEcxQjV2S3N5ZnE3R2ZUZlNnZUJBbzRNaks1U2w4TmROcWRsMUxQUGlSVExiUExZVGNrWFFCYmM3NlkzR3htd2tDZ0xhUWdPN2lIWFhBMlNHaFMzRkVqU2NYdw?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "생활 속 환경 개선부터 탄소중립까지…제천시 환경행정 경쟁력 입증 - 중도일보",
-      "source": "중도일보",
-      "date": "Sun, 27 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44N01LaDd2WU5PZi13TVZ2clFQWlhuV2M5SzBONlk3N1FNY3FZc0VXMUNiUmY4eTZDWTgxOXZ1dXhQNHlYOUotSzZISVpqemFlTzB6V1dtRE9LcFNnV1R2R3JMOWY?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "동대문구, 환경보전위원회 열어…2027년 기후환경 정책 방향 논의 - 전국매일신문",
-      "source": "전국매일신문",
-      "date": "Sun, 27 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4ycDRZVVpLTUVEVnJEU2c1VENEQUFoZW1sbGJYdXFCbFRhOTVmRTNRczg2VXVVTTVBM1ZBVHZXbTRrWVFfc0VRckdzWkwxdnZtTUNUdWQ1SVhwVUx4c29udmg4dVdVUUF5eTEyWUF3?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "예천군, 탄소중립·환경관리 평가 2년 연속 우수기관 선정 - 신아일보",
-      "source": "신아일보",
-      "date": "Sun, 27 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96TVhvZmZMa1U1UWNrZXppanExekVqdE9xOEhGdlNHU1I2X2x0dmhLOUhaTzJoYXREcXJtemk3bk1zajM0N3YwNnJmUDVLQ3NUTEVsSjlIQTBhVHFfZG5ZQ3ppNWZLbmwtZ256SkFxY2o?oc=5"
     },
     {
       "tag": "환경뉴스",
@@ -55,11 +55,11 @@
     },
     {
       "tag": "환경뉴스",
-      "title": "의성군, ‘경북 탄소중립 실천 평가’ 최우수상…환경행정 4관왕 쾌거 - 영남경제",
-      "source": "영남경제",
-      "date": "Fri, 25 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsMGtMelhkVXNuOWJnVjd3LWVDaGY4bXJzQW5zYXJ6c21lSEFsal9zWlFQRVBQRE9ZWElTRVJtOWtrdnd5VFhiVDR2RXlPalE0NjA1OGJiMEZvRmYyelF2amVObEZWTUE?oc=5"
+      "title": "포항시, 경북도 탄소중립 실천 평가 우수상 수상 - 신아일보",
+      "source": "신아일보",
+      "date": "Mon, 28 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IR1YtUWpFdFlTZTFDdE9fYmdtdThUZVFiRGM5OHVmcWktUWtvMldsS0E1UXpPaDZqQzdWV0plUDAxSEJqR21LXzNEMmJSMTBsb0V0cThmU0g2NEp5QmRzMHBwWERvWGVaZXlhaUJNSG8?oc=5"
     }
   ],
-  "fact": "산업화 이전 대비 대기 중 이산화탄소 농도는 약 50% 증가했습니다."
+  "fact": "나무 한 그루는 평균적으로 1년에 약 20~25kg의 이산화탄소를 흡수합니다."
 }
