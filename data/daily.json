@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T13:07:22.570951+09:00",
-  "generated_at_display": "2026-12-29 13:07 KST",
+  "generated_at": "2026-12-30T11:26:41.198267+09:00",
+  "generated_at_display": "2026-12-30 11:26 KST",
   "world_co2": {
     "value": null,
     "delta": "세계 배출량은 Carbon Monitor/Climate TRACE 등 외부 소스 연동 필요 (README 참고)",
@@ -14,52 +14,52 @@
   "air": {
     "pm10": null,
     "pm25": null,
-    "cai": "정상 수신",
+    "cai": "수집 실패: <urlopen error timed out>",
     "sido": "대구 동구(신암동)"
   },
   "news": [
     {
       "tag": "환경뉴스",
-      "title": "한국표준협회, 국내 최초 탄소중립 시범 검증 완료…국제표준 기반 신뢰성 확보 - 스마트경제",
-      "source": "스마트경제",
+      "title": "수원특례시의회 환경안전위원회, 탄소중립 정책 제안 시민간담회 개최 - 뉴스파이어",
+      "source": "뉴스파이어",
+      "date": "Wed, 30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jWkliWllyWXNWY2F5bG9ZWUVpZTFVRjJGa0lyZmI2YzJiU0pPWWtBZzZsQVQwd2FmaUxHbWxDaW1jNmNVLUZzTHRWYXd3NzZqNWxfRFByclotaV8wODBnaUZzcjVjU014SkdDRXUxMA?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "[현장 속 의정활동] 수원시민이 제안한 탄소중립 정책…버스공영제·미니태양광 확대 - 인천일보",
+      "source": "인천일보",
+      "date": "Wed, 30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HT0tES0lyWXp3el9TNlpMNnpuWUIxNVVieno2U0k4RGJEZU4zYkFoUnlNNVhScVFiRkF4VUZtWHhUOC1yb3ZtLWlWQTZmS3FuNzFWQU4tUm52di1EeXFLOGhaRkYyY3I1Unp2dXMyZEQ?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "탄소중립 실현할 과학적 해법…기후 전문가 찾는다 - 수소신문",
+      "source": "수소신문",
       "date": "Tue, 29 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ROWMyN2wyblNKTDhnM3FxYkVrdjFnQmVkdlpNMjdnSk5QVmRoSFROb28zWExWY2JZZHNZem83aG5WRTJaRWRISFBOLWxsdWF3VDJMclJndkROSGZoQS1LQm9nMklaTUFQb2FTYy1vWE4?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtV0E4SEJiZVd1QmQ1YWxpb1ZjcTQ0VEJMU1ZTM1dyWml5TlJIRHpGalJwUDdJekpJa0I2VnVKZ1ZGT2VpX2ttQXNXem5WNmpXX1RaZTFfVGQ3M09FWURmQjdjOTlQYkdZbWlCT2tURm3SAXRBVV95cUxQUURsSFZrNkMzeFFEalhjejlWamRIbFVsUm14em1jbks1S0VNc1E2Q1RLNGRoUENkalZtOXdkN3dLdHZ0ejJGZ0QyX1FUb1ZIeG45eGs1UlpGZXl3MThLS1RNRkxLMTZNWUo0VkJ0aTBGeG81ag?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "해양에서 탄소중립 해법 모색…2030년 온실가스 배출량 70% 저감 - 에너지신문",
-      "source": "에너지신문",
-      "date": "Mon, 28 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWNGFYX2hxS29idDMtdDVIQWVMZkRpMDdsWDdwT3plZVQwVjNwajBDdmF4bUpWWlpmSms5bHNMYVRDRnVZYWVWU0VZZTJSd1BKMVFIOG1NVFpwTXBsTlNlckJmQ1AtdFlYSE1hNHduWnFHQQ?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "완주 LH너나들이 작은도서관, 탄소중립 실천 공동체로…전북도 운영평가 우수상 - 더펜뉴스",
-      "source": "더펜뉴스",
+      "title": "2026 탄소중립 녹색성장 이행성과 공유 컨퍼런스 개최 - 국가기후위기대응위원회",
+      "source": "국가기후위기대응위원회",
       "date": "Tue, 29 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QaWVwM0xzUWxtcTBRMVJwY3NkVjI4SXpUSFYwcjh4TV9BR2ZDTFBpQmtVN0JqQURESDNXNVM3N0Zab2NRbENSZTVqVHdJeDRlSFpLREdzemRaRDExWnBCbm5wUQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNnNvdFo5Z2lweWw1YVRlTXhTWGNaOGJWcmY2bkpFSnc3cnNKb2dBTVloaVBBeXlXd3ptdTZuOC1DazNYWXFOdTRMMlVfRElzOVlIdF93WGhmYVNrNmxvNnBsTDREM21STXFjaWpwd21Pc2JlczVYTWZVVXJwYzhDeEZ1UV9uV2V3akN4N1hfWEFwak8ySkpTc05rcmFQR1AtTmtqaVlKcHVKeV9CUmR1bExzaUlHLVJJRzlzNjNLVkpKT3pNUEN0NzFEa3FNY3hkLTJXTWhlelM?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "[특별 기획] 아동친화도시의 꿈, 탄소중립 학교로 이어지다 - 굿모닝충청",
-      "source": "굿모닝충청",
-      "date": "Sun, 27 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTkNOYzJNRFJoOW9MX1pUdEcxQjV2S3N5ZnE3R2ZUZlNnZUJBbzRNaks1U2w4TmROcWRsMUxQUGlSVExiUExZVGNrWFFCYmM3NlkzR3htd2tDZ0xhUWdPN2lIWFhBMlNHaFMzRkVqU2NYdw?oc=5"
+      "title": "부천시, ‘2026년 탄소중립 성과운동회’ 성료 - 경인매일",
+      "source": "경인매일",
+      "date": "Wed, 30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ITlFyLWFGWHdzU09YVTVBZHBPUXFlclY4bGQ1UVVpcThIVnd1dmN6UW0zRWtPNFVvdUQ1bVdsblBCVF85Zjd2WVQ3UjFFYWx4MVh6N2t2U01HLW5aUU1sUjd6eXFaYVBr?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "김산 무안군수, 미래세대 환경교육 강화…탄소중립 실천문화 확산 - 서울경제TV",
-      "source": "서울경제TV",
-      "date": "Thu, 24 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZZENZeE1JdDNUczJPbUp6ZzRVMVJmVVdHeUJPVTJYN1NlNVBQTHlpMkh6VEc2T3JYOWN0TDF2UVpVNmswRVdyNlF3UV9oNVJrSjBxd1N3YzhoVFlMcVVqVV9Bd18?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "포항시, 경북도 탄소중립 실천 평가 우수상 수상 - 신아일보",
-      "source": "신아일보",
-      "date": "Mon, 28 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IR1YtUWpFdFlTZTFDdE9fYmdtdThUZVFiRGM5OHVmcWktUWtvMldsS0E1UXpPaDZqQzdWV0plUDAxSEJqR21LXzNEMmJSMTBsb0V0cThmU0g2NEp5QmRzMHBwWERvWGVaZXlhaUJNSG8?oc=5"
+      "title": "대전 서구, 환경관리 우수지자체 ‘그린시티’ 장관상 - 타임뉴스",
+      "source": "타임뉴스",
+      "date": "Wed, 30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLclM3Yi1pMzE5azZ1MUlyNG5vM2VGazNfNGMzbTdJWEM2eG5PdXZzWWh3SGhTRGVYXzJLTFRvekxqT0d1WkZ4R2Uyb19pVVlfY1Fleg?oc=5"
     }
   ],
-  "fact": "나무 한 그루는 평균적으로 1년에 약 20~25kg의 이산화탄소를 흡수합니다."
+  "fact": "전 세계 플라스틱의 약 9%만이 실제로 재활용되고 있습니다."
 }
