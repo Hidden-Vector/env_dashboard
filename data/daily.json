@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T11:26:41.198267+09:00",
-  "generated_at_display": "2026-12-30 11:26 KST",
+  "generated_at": "2026-12-31T11:09:33.081200+09:00",
+  "generated_at_display": "2026-12-31 11:09 KST",
   "world_co2": {
     "value": null,
     "delta": "세계 배출량은 Carbon Monitor/Climate TRACE 등 외부 소스 연동 필요 (README 참고)",
@@ -12,25 +12,25 @@
     "unit": "만 톤"
   },
   "air": {
-    "pm10": null,
-    "pm25": null,
-    "cai": "수집 실패: <urlopen error timed out>",
+    "pm10": 45,
+    "pm25": 23,
+    "cai": "보통",
     "sido": "대구 동구(신암동)"
   },
   "news": [
     {
       "tag": "환경뉴스",
-      "title": "수원특례시의회 환경안전위원회, 탄소중립 정책 제안 시민간담회 개최 - 뉴스파이어",
-      "source": "뉴스파이어",
+      "title": "인천시환경교육센터 새 수탁기관에 '미래탄소중립포럼' - 인천in 시민의 손으로 만드는 인터넷신문",
+      "source": "인천in 시민의 손으로 만드는 인터넷신문",
       "date": "Wed, 30 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jWkliWllyWXNWY2F5bG9ZWUVpZTFVRjJGa0lyZmI2YzJiU0pPWWtBZzZsQVQwd2FmaUxHbWxDaW1jNmNVLUZzTHRWYXd3NzZqNWxfRFByclotaV8wODBnaUZzcjVjU014SkdDRXUxMA?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fUEd6VUszVVV3UkdVd2RZZGFuWFNJY2x3NXBZMkhZc3o4YTBMaXU1ZGNCN3kya3lyVy16MU5ETzV3aFpCLXB1UzU3UnVuWGpsMWZjM19zWTJUNGJwaDhLQThJR0VYR0RSWlpwbQ?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "[현장 속 의정활동] 수원시민이 제안한 탄소중립 정책…버스공영제·미니태양광 확대 - 인천일보",
-      "source": "인천일보",
+      "title": "인천환경교육센터 새 운영기관에 미래탄소중립포럼…3년간 9억 원 규모 - 쓰담미디어",
+      "source": "쓰담미디어",
       "date": "Wed, 30 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HT0tES0lyWXp3el9TNlpMNnpuWUIxNVVieno2U0k4RGJEZU4zYkFoUnlNNVhScVFiRkF4VUZtWHhUOC1yb3ZtLWlWQTZmS3FuNzFWQU4tUm52di1EeXFLOGhaRkYyY3I1Unp2dXMyZEQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NbEE3dVlSbW5YR19oTXY0WHlSOC1Cb3JKNUxGekxQRS16a190SkxObUVSbThaR1hTZGk1cnowSDRHUFJnMmI4a21aWktmUTRNN1hDX0liWmhYWUIwdHhJaGxZbVRtQjg?oc=5"
     },
     {
       "tag": "환경뉴스",
@@ -41,25 +41,25 @@
     },
     {
       "tag": "환경뉴스",
-      "title": "2026 탄소중립 녹색성장 이행성과 공유 컨퍼런스 개최 - 국가기후위기대응위원회",
-      "source": "국가기후위기대응위원회",
-      "date": "Tue, 29 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNnNvdFo5Z2lweWw1YVRlTXhTWGNaOGJWcmY2bkpFSnc3cnNKb2dBTVloaVBBeXlXd3ptdTZuOC1DazNYWXFOdTRMMlVfRElzOVlIdF93WGhmYVNrNmxvNnBsTDREM21STXFjaWpwd21Pc2JlczVYTWZVVXJwYzhDeEZ1UV9uV2V3akN4N1hfWEFwak8ySkpTc05rcmFQR1AtTmtqaVlKcHVKeV9CUmR1bExzaUlHLVJJRzlzNjNLVkpKT3pNUEN0NzFEa3FNY3hkLTJXTWhlelM?oc=5"
+      "title": "박정 의원,“탄소중립 시대, 그린 전환 선도해야”…'2026년 올해의 환경인상' 수상 소감 - 대한일보",
+      "source": "대한일보",
+      "date": "Wed, 30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aQkZvemZNdjZ5N2JPbUtpYWNXWjh6VWRaSGdQUG5Jdkd1Sm1MMGtER1FzcC1EemwzSUZCYm5mdGxycHN0RWtlazZmc3FjQ1E0el85TkxTazVNVnJseUwzSlV3OUczY0w3QzZpX1RtZw?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "부천시, ‘2026년 탄소중립 성과운동회’ 성료 - 경인매일",
-      "source": "경인매일",
+      "title": "용인특례시, 환경보전·탄소중립 등 7개 분야 유공자 57명 표창 - 유교신문",
+      "source": "유교신문",
       "date": "Wed, 30 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ITlFyLWFGWHdzU09YVTVBZHBPUXFlclY4bGQ1UVVpcThIVnd1dmN6UW0zRWtPNFVvdUQ1bVdsblBCVF85Zjd2WVQ3UjFFYWx4MVh6N2t2U01HLW5aUU1sUjd6eXFaYVBr?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85Nl9HaEVDalFmdUZCYy1KcEJOYjFpV2pISXNZYnRBaGZndWEwYXhUaERSM01nZTk2cDRqYVhwd256dTd3YV9mU01TUmx3djRFYjh1SWo2OW9SOVhESTZTcw?oc=5"
     },
     {
       "tag": "환경뉴스",
-      "title": "대전 서구, 환경관리 우수지자체 ‘그린시티’ 장관상 - 타임뉴스",
-      "source": "타임뉴스",
+      "title": "용인특례시, 환경보전·탄소중립 실천 유공자 57명 표창 - 이뉴스투데이",
+      "source": "이뉴스투데이",
       "date": "Wed, 30 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLclM3Yi1pMzE5azZ1MUlyNG5vM2VGazNfNGMzbTdJWEM2eG5PdXZzWWh3SGhTRGVYXzJLTFRvekxqT0d1WkZ4R2Uyb19pVVlfY1Fleg?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nN1pSNnljWXhVRS1fVE1BVk56eFNyck9CZWVhMjBJckVOX1lHYjg4WjQ3NHJmeWZ3bklDYzNCb3JSUlFrQ2JLM0FwSFgzNnBZX3VYVl9JSjdXRGlxZ21JWEtYeXZ2eWNGTDVPS0g5bXXSAXRBVV95cUxQeHZkVU1TMWQ4djAyYm13dWE5SlVOdVJSdFlsNnRnWHItSjd5b0VEdXQ4M3NJZVdHbTlFUFFOYUFSeUdsWEdod3ZmUlJtWDF1dUlHTW9rNHdLUVFBZUQ5VWc1aWdfV0pvdk0wSFdfN21aMXpaOQ?oc=5"
     }
   ],
-  "fact": "전 세계 플라스틱의 약 9%만이 실제로 재활용되고 있습니다."
+  "fact": "태양광 발전 비용은 지난 10여 년간 큰 폭으로 하락해 여러 지역에서 가장 저렴한 전력원 중 하나가 되었습니다."
 }
