@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T11:09:33.081200+09:00",
-  "generated_at_display": "2026-12-31 11:09 KST",
+  "generated_at": "2027-01-01T11:27:18.352751+09:00",
+  "generated_at_display": "2027-01-01 11:27 KST",
   "world_co2": {
     "value": null,
     "delta": "세계 배출량은 Carbon Monitor/Climate TRACE 등 외부 소스 연동 필요 (README 참고)",
@@ -12,26 +12,12 @@
     "unit": "만 톤"
   },
   "air": {
-    "pm10": 45,
-    "pm25": 23,
+    "pm10": 31,
+    "pm25": 6,
     "cai": "보통",
     "sido": "대구 동구(신암동)"
   },
   "news": [
-    {
-      "tag": "환경뉴스",
-      "title": "인천시환경교육센터 새 수탁기관에 '미래탄소중립포럼' - 인천in 시민의 손으로 만드는 인터넷신문",
-      "source": "인천in 시민의 손으로 만드는 인터넷신문",
-      "date": "Wed, 30 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fUEd6VUszVVV3UkdVd2RZZGFuWFNJY2x3NXBZMkhZc3o4YTBMaXU1ZGNCN3kya3lyVy16MU5ETzV3aFpCLXB1UzU3UnVuWGpsMWZjM19zWTJUNGJwaDhLQThJR0VYR0RSWlpwbQ?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "인천환경교육센터 새 운영기관에 미래탄소중립포럼…3년간 9억 원 규모 - 쓰담미디어",
-      "source": "쓰담미디어",
-      "date": "Wed, 30 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NbEE3dVlSbW5YR19oTXY0WHlSOC1Cb3JKNUxGekxQRS16a190SkxObUVSbThaR1hTZGk1cnowSDRHUFJnMmI4a21aWktmUTRNN1hDX0liWmhYWUIwdHhJaGxZbVRtQjg?oc=5"
-    },
     {
       "tag": "환경뉴스",
       "title": "탄소중립 실현할 과학적 해법…기후 전문가 찾는다 - 수소신문",
@@ -41,10 +27,31 @@
     },
     {
       "tag": "환경뉴스",
-      "title": "박정 의원,“탄소중립 시대, 그린 전환 선도해야”…'2026년 올해의 환경인상' 수상 소감 - 대한일보",
-      "source": "대한일보",
+      "title": "성남시, '2026 대한민국환경ESG공헌대상'서 탄소중립시민실천 단체상 - 매일일보",
+      "source": "매일일보",
+      "date": "Thu, 31 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WX1lXdHVtTlFoTjBBZ0FSTFJ4YzZKdWVRWEtwVU0xdmRrN2x3ZEp3emJELUpOVnRsa1BTX2ljanR2MXFMRDNTdEtrdWJUalVTZVRCSzhkTktWVEQ2bjNvdGNaNGI?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "2026 탄소중립 녹색성장 이행성과 공유 컨퍼런스 개최 - 국가기후위기대응위원회",
+      "source": "국가기후위기대응위원회",
+      "date": "Thu, 31 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaEpJc0ZhMFpkWE4wOVdoOE5HQkpDLTlDM2I3ZFdGYWlSREJsSUdNc1I3UFE3Qko4UDU5ei1XT1lUN0NBX0ppOG5pQkpFYTI2UHAwQ3laZzJxOFFYMWdpUjB6Wk14R1U0TEhDdkxGN1NwSDc5MldkN1hFb0xMeGxiU2JleS1TTVdNTHIzR0tqV2lxR3NYeE5wal82X1B6b0VaM2dfZEdZbjlSbVR4UGJNNDA2eWI4bEt1Q1pNWTBjU25GT2pOZVZFNHl0MjUzOEJEZTdFdHBIcw?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "대한민국 환경 ESG 공헌대상 탄소중립시민실천 부문, 성남시 단체상 수상 - 분당신문",
+      "source": "분당신문",
+      "date": "Fri, 01 Jan 2027",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Ba2RBQUpkQk1DakdSUGY2NG05b2prWHE2SWhrbnI4bVN6RThaQXRaX1A1WDhOb1o0T01JUnFpSnJSVXo2c0FKVE12TQ?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "인천시환경교육센터 새 수탁기관에 '미래탄소중립포럼' - 인천in 시민의 손으로 만드는 인터넷신문",
+      "source": "인천in 시민의 손으로 만드는 인터넷신문",
       "date": "Wed, 30 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aQkZvemZNdjZ5N2JPbUtpYWNXWjh6VWRaSGdQUG5Jdkd1Sm1MMGtER1FzcC1EemwzSUZCYm5mdGxycHN0RWtlazZmc3FjQ1E0el85TkxTazVNVnJseUwzSlV3OUczY0w3QzZpX1RtZw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fUEd6VUszVVV3UkdVd2RZZGFuWFNJY2x3NXBZMkhZc3o4YTBMaXU1ZGNCN3kya3lyVy16MU5ETzV3aFpCLXB1UzU3UnVuWGpsMWZjM19zWTJUNGJwaDhLQThJR0VYR0RSWlpwbQ?oc=5"
     },
     {
       "tag": "환경뉴스",
@@ -52,14 +59,7 @@
       "source": "유교신문",
       "date": "Wed, 30 Dec 2026",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85Nl9HaEVDalFmdUZCYy1KcEJOYjFpV2pISXNZYnRBaGZndWEwYXhUaERSM01nZTk2cDRqYVhwd256dTd3YV9mU01TUmx3djRFYjh1SWo2OW9SOVhESTZTcw?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "용인특례시, 환경보전·탄소중립 실천 유공자 57명 표창 - 이뉴스투데이",
-      "source": "이뉴스투데이",
-      "date": "Wed, 30 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nN1pSNnljWXhVRS1fVE1BVk56eFNyck9CZWVhMjBJckVOX1lHYjg4WjQ3NHJmeWZ3bklDYzNCb3JSUlFrQ2JLM0FwSFgzNnBZX3VYVl9JSjdXRGlxZ21JWEtYeXZ2eWNGTDVPS0g5bXXSAXRBVV95cUxQeHZkVU1TMWQ4djAyYm13dWE5SlVOdVJSdFlsNnRnWHItSjd5b0VEdXQ4M3NJZVdHbTlFUFFOYUFSeUdsWEdod3ZmUlJtWDF1dUlHTW9rNHdLUVFBZUQ5VWc1aWdfV0pvdk0wSFdfN21aMXpaOQ?oc=5"
     }
   ],
-  "fact": "태양광 발전 비용은 지난 10여 년간 큰 폭으로 하락해 여러 지역에서 가장 저렴한 전력원 중 하나가 되었습니다."
+  "fact": "전 세계 온실가스 배출량의 약 4분의 1은 식량 생산 과정에서 발생합니다."
 }
