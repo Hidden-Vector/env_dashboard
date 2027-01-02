@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T11:27:18.352751+09:00",
-  "generated_at_display": "2027-01-01 11:27 KST",
+  "generated_at": "2027-01-02T11:25:25.688697+09:00",
+  "generated_at_display": "2027-01-02 11:25 KST",
   "world_co2": {
     "value": null,
     "delta": "세계 배출량은 Carbon Monitor/Climate TRACE 등 외부 소스 연동 필요 (README 참고)",
@@ -12,25 +12,25 @@
     "unit": "만 톤"
   },
   "air": {
-    "pm10": 31,
-    "pm25": 6,
+    "pm10": 16,
+    "pm25": 5,
     "cai": "보통",
     "sido": "대구 동구(신암동)"
   },
   "news": [
     {
       "tag": "환경뉴스",
+      "title": "성남시, 대한민국 환경 ESG 공헌대상 수상…탄소중립 실천 성과 인정 - 동방일보",
+      "source": "동방일보",
+      "date": "Sat, 02 Jan 2027",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDdUhlNFVqekVEc3VGQmlUTTBHYlRIakJIXzM2VTZhcDFjU19IV3NPLTBBdjJSUEY0TlU2SV9MVC1idnQ1cC0wRXFVX0tPLUt4cnNpakdYeU5FWDRtTFIxQjgtRkZid25aZGg5WkR6OWl4UWs?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
       "title": "탄소중립 실현할 과학적 해법…기후 전문가 찾는다 - 수소신문",
       "source": "수소신문",
       "date": "Tue, 29 Dec 2026",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtV0E4SEJiZVd1QmQ1YWxpb1ZjcTQ0VEJMU1ZTM1dyWml5TlJIRHpGalJwUDdJekpJa0I2VnVKZ1ZGT2VpX2ttQXNXem5WNmpXX1RaZTFfVGQ3M09FWURmQjdjOTlQYkdZbWlCT2tURm3SAXRBVV95cUxQUURsSFZrNkMzeFFEalhjejlWamRIbFVsUm14em1jbks1S0VNc1E2Q1RLNGRoUENkalZtOXdkN3dLdHZ0ejJGZ0QyX1FUb1ZIeG45eGs1UlpGZXl3MThLS1RNRkxLMTZNWUo0VkJ0aTBGeG81ag?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "성남시, '2026 대한민국환경ESG공헌대상'서 탄소중립시민실천 단체상 - 매일일보",
-      "source": "매일일보",
-      "date": "Thu, 31 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WX1lXdHVtTlFoTjBBZ0FSTFJ4YzZKdWVRWEtwVU0xdmRrN2x3ZEp3emJELUpOVnRsa1BTX2ljanR2MXFMRDNTdEtrdWJUalVTZVRCSzhkTktWVEQ2bjNvdGNaNGI?oc=5"
     },
     {
       "tag": "환경뉴스",
@@ -41,25 +41,25 @@
     },
     {
       "tag": "환경뉴스",
-      "title": "대한민국 환경 ESG 공헌대상 탄소중립시민실천 부문, 성남시 단체상 수상 - 분당신문",
-      "source": "분당신문",
-      "date": "Fri, 01 Jan 2027",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Ba2RBQUpkQk1DakdSUGY2NG05b2prWHE2SWhrbnI4bVN6RThaQXRaX1A1WDhOb1o0T01JUnFpSnJSVXo2c0FKVE12TQ?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
-      "title": "인천시환경교육센터 새 수탁기관에 '미래탄소중립포럼' - 인천in 시민의 손으로 만드는 인터넷신문",
-      "source": "인천in 시민의 손으로 만드는 인터넷신문",
-      "date": "Wed, 30 Dec 2026",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fUEd6VUszVVV3UkdVd2RZZGFuWFNJY2x3NXBZMkhZc3o4YTBMaXU1ZGNCN3kya3lyVy16MU5ETzV3aFpCLXB1UzU3UnVuWGpsMWZjM19zWTJUNGJwaDhLQThJR0VYR0RSWlpwbQ?oc=5"
-    },
-    {
-      "tag": "환경뉴스",
       "title": "용인특례시, 환경보전·탄소중립 등 7개 분야 유공자 57명 표창 - 유교신문",
       "source": "유교신문",
       "date": "Wed, 30 Dec 2026",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85Nl9HaEVDalFmdUZCYy1KcEJOYjFpV2pISXNZYnRBaGZndWEwYXhUaERSM01nZTk2cDRqYVhwd256dTd3YV9mU01TUmx3djRFYjh1SWo2OW9SOVhESTZTcw?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "성남시, '2026 대한민국환경ESG공헌대상'서 탄소중립시민실천 단체상 - 매일일보",
+      "source": "매일일보",
+      "date": "Thu, 31 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WX1lXdHVtTlFoTjBBZ0FSTFJ4YzZKdWVRWEtwVU0xdmRrN2x3ZEp3emJELUpOVnRsa1BTX2ljanR2MXFMRDNTdEtrdWJUalVTZVRCSzhkTktWVEQ2bjNvdGNaNGI?oc=5"
+    },
+    {
+      "tag": "환경뉴스",
+      "title": "인천시환경교육센터 새 수탁기관에 '미래탄소중립포럼' - incheonin.com",
+      "source": "incheonin.com",
+      "date": "Wed, 30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fUEd6VUszVVV3UkdVd2RZZGFuWFNJY2x3NXBZMkhZc3o4YTBMaXU1ZGNCN3kya3lyVy16MU5ETzV3aFpCLXB1UzU3UnVuWGpsMWZjM19zWTJUNGJwaDhLQThJR0VYR0RSWlpwbQ?oc=5"
     }
   ],
-  "fact": "전 세계 온실가스 배출량의 약 4분의 1은 식량 생산 과정에서 발생합니다."
+  "fact": "산업화 이전 대비 대기 중 이산화탄소 농도는 약 50% 증가했습니다."
 }
